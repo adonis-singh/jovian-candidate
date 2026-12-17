@@ -1,0 +1,3529 @@
+{
+  "preregistration_utc": "2026-12-17T00:56:07Z",
+  "orbit_model": {
+    "ephemeris": "JPL DE440s + REBOUND IAS15 (Sun + 8 planets + Jupiter/Galilean J2_eff = 2.3014e8 km^2)",
+    "input_tracklets": [
+      "S85294b",
+      "j4c1111",
+      "j3c023a",
+      "j1150c8"
+    ],
+    "n_obs": 16,
+    "weights_arcsec": {
+      "USNO-A1.0 (a)": 0.4,
+      "Gaia DR2 (V)": 0.15
+    },
+    "t0_tdb": 2461060.127147764,
+    "y0_jup_icrf_au_auday": [
+      -0.19128606770200288,
+      -0.011863304814317346,
+      0.014832154453129619,
+      -0.00011227324517109252,
+      0.0007942239567676762,
+      0.000662680555793776
+    ],
+    "chi2": 35.10460989434997,
+    "dof": 26,
+    "rms_arcsec": 0.24134238483664652,
+    "uncertainty_inflation_factor": 1.1619713006907033,
+    "osculating_elements_at_t0": {
+      "epoch_jd_tdb": 2461060.127147764,
+      "a_au": 0.15214114201106188,
+      "a_km": 22759990.890721172,
+      "e": 0.283830893378844,
+      "i_deg": 163.25285610626958,
+      "Omega_deg": 200.05234984787813,
+      "omega_deg": 215.71465822242573,
+      "M_deg": 152.12152757589092,
+      "nu_deg": 163.6073189550993,
+      "period_days": 701.4780231223394,
+      "q_au": 0.10895878575438461,
+      "Q_au": 0.19532349826773915
+    }
+  },
+  "decision_rules": {
+    "preregistration_utc": "2026-12-17T00:56:07Z",
+    "pixels_examined_prior": false,
+    "astrometric_reduction": {
+      "reference_catalog": "Gaia DR3 (epoch-propagated using Gaia PM from J2016.0 to frame UTC mid-exposure)",
+      "min_gaia_stars": 10,
+      "max_wcs_rms_arcsec": 0.15,
+      "model": "Local affine + quadratic/SIP refinement on target CCD/cutout with iterative 3-sigma clipping"
+    },
+    "detection_statistic": {
+      "name": "Empirically calibrated PSF-matched filter SNR (MAD-normalized)",
+      "single_frame_snr_threshold": 5.0,
+      "stack_snr_threshold": 5.5,
+      "marginal_snr_range": [
+        4.0,
+        5.5
+      ],
+      "search_window_rule": "Ellipse centered on 4-tracklet prediction with semi-axes max(3.5 * sigma_inflated, 1.5 arcsec); also check 3-tracklet-only prediction separately if offset > 2.0 arcsec",
+      "moving_vs_stationary_rule": "SNR_moving - SNR_stationary >= 2.0 OR confirmed motion >= 2.0 * FWHM between split-half / first-last frames with both halves SNR >= 2.5",
+      "psf_consistency_rule": "0.65 <= FWHM_source / FWHM_star <= 1.80",
+      "edge_and_gap_mask": "Reject/flag any predicted position within 5 pixels of chip edge, bad column, or detector gap",
+      "outlier_frame_rejection": "For stacks with N >= 3 frames, no single frame may contribute > 65% of total stacked flux (leave-one-out check)",
+      "time_shuffled_controls": "N_ctrl = 100 shuffled-timestamp (or off-rate velocity, |dv| >= 3*FWHM/dt_span when N<=3) shift-and-stack controls per stacked epoch; require empirical p <= 0.01 (true-rate peak > 99th percentile of control peaks in equal-area search aperture)",
+      "orbit_refit_rejection_threshold": "Only confirmed detections passing all criteria enter archival orbit refit; flag any archival astrometric residual > max(3.5 * sigma_astrom, 0.8 arcsec)"
+    },
+    "photometric_model": {
+      "H_r_mean": 17.405513454340316,
+      "H_r_std": 0.3681505592040888,
+      "G_slope": 0.15,
+      "color_assumptions": {
+        "g_minus_r": 0.5,
+        "r_minus_i": 0.2,
+        "VR_minus_r": 0.0,
+        "r_minus_R": 0.2
+      },
+      "expected_mag_uncertainty": 0.5
+    }
+  },
+  "predictions": [
+    {
+      "archive": "CFHT",
+      "frame_id": "696077p",
+      "obs_code": "T14",
+      "filter": "r.MP9601",
+      "exptime_s": 140.09,
+      "utc_mid_iso": "2003-03-25T06:44:19.280",
+      "jd_mid_utc": 2452723.780778706,
+      "ra_deg": 132.8552805330114,
+      "dec_deg": 18.042738420322546,
+      "ra_hms": "08:51:25.267",
+      "dec_dms": "+18:02:33.86",
+      "vra_cosd_arcsec_hr": -5.835956478770299,
+      "vdec_arcsec_hr": 1.3896093493173112,
+      "total_rate_arcsec_hr": 5.999116782144777,
+      "trail_arcsec": 0.2334489638918505,
+      "sigma_ra_infl_arcsec": 0.2528641240080942,
+      "sigma_dec_infl_arcsec": 0.10403382785026068,
+      "err_ellipse_raw_arcsec": [
+        0.22147964954405785,
+        0.07949664448254026,
+        78.50775149771269
+      ],
+      "err_ellipse_infl_arcsec": [
+        0.25735299645723003,
+        0.09237281938992374,
+        78.50775149771269
+      ],
+      "search_window_arcsec": [
+        1.5,
+        1.5,
+        78.50775149771269
+      ],
+      "diff_3tracklet_arcsec": [
+        -0.8812581198375468,
+        -0.9927912051622911
+      ],
+      "sigma_3tracklet_maj_arcsec": 5.073816695805026,
+      "diff_uniform_wt_arcsec": [
+        -0.07040332971589179,
+        -0.009351690493986098
+      ],
+      "r_helio_au": 5.3288640465137505,
+      "delta_au": 4.727501186060056,
+      "phase_deg": 8.924768806892397,
+      "pred_r_mag": 25.014656718987112,
+      "pred_band_mag": 25.014656718987112,
+      "offset_from_pointing_arcmin": [
+        7.083301899408446,
+        -5.435674780647233,
+        8.928590376936755
+      ]
+    },
+    {
+      "archive": "CFHT",
+      "frame_id": "696083p",
+      "obs_code": "T14",
+      "filter": "r.MP9601",
+      "exptime_s": 140.101,
+      "utc_mid_iso": "2003-03-25T07:07:44.513",
+      "jd_mid_utc": 2452723.7970429696,
+      "ra_deg": 132.85461528588127,
+      "dec_deg": 18.04288819710719,
+      "ra_hms": "08:51:25.108",
+      "dec_dms": "+18:02:34.40",
+      "vra_cosd_arcsec_hr": -5.830516545679991,
+      "vdec_arcsec_hr": 1.3730676865577607,
+      "total_rate_arcsec_hr": 5.990011524305877,
+      "trail_arcsec": 0.2331129457129938,
+      "sigma_ra_infl_arcsec": 0.2528889239354743,
+      "sigma_dec_infl_arcsec": 0.10400135304086118,
+      "err_ellipse_raw_arcsec": [
+        0.22149563623849255,
+        0.07947905813278353,
+        78.51668013494556
+      ],
+      "err_ellipse_infl_arcsec": [
+        0.2573715725373561,
+        0.09235238455622251,
+        78.51668013494556
+      ],
+      "search_window_arcsec": [
+        1.5,
+        1.5,
+        78.51668013494556
+      ],
+      "diff_3tracklet_arcsec": [
+        -0.8819304665803646,
+        -0.9922835444456268
+      ],
+      "sigma_3tracklet_maj_arcsec": 5.074459801889214,
+      "diff_uniform_wt_arcsec": [
+        -0.07039896531729166,
+        -0.009347644642332398
+      ],
+      "r_helio_au": 5.328869131816311,
+      "delta_au": 4.727733932336374,
+      "phase_deg": 8.926611642834441,
+      "pred_r_mag": 25.014843114134152,
+      "pred_band_mag": 25.014843114134152,
+      "offset_from_pointing_arcmin": [
+        7.047625833920086,
+        -5.428368173568714,
+        8.895853580334578
+      ]
+    },
+    {
+      "archive": "CFHT",
+      "frame_id": "696089p",
+      "obs_code": "T14",
+      "filter": "r.MP9601",
+      "exptime_s": 140.114,
+      "utc_mid_iso": "2003-03-25T07:28:36.446",
+      "jd_mid_utc": 2452723.811532945,
+      "ra_deg": 132.85402334852526,
+      "dec_deg": 18.04302012357108,
+      "ra_hms": "08:51:24.966",
+      "dec_dms": "+18:02:34.87",
+      "vra_cosd_arcsec_hr": -5.821604925561089,
+      "vdec_arcsec_hr": 1.3583482258354707,
+      "total_rate_arcsec_hr": 5.977975728618134,
+      "trail_arcsec": 0.23266613645544476,
+      "sigma_ra_infl_arcsec": 0.25290784114687287,
+      "sigma_dec_infl_arcsec": 0.10397274228073171,
+      "err_ellipse_raw_arcsec": [
+        0.22150736809130397,
+        0.07946321828075585,
+        78.52422240000233
+      ],
+      "err_ellipse_infl_arcsec": [
+        0.25738520461362685,
+        0.09233397910275914,
+        78.52422240000233
+      ],
+      "search_window_arcsec": [
+        1.5,
+        1.5,
+        78.52422240000233
+      ],
+      "diff_3tracklet_arcsec": [
+        -0.8825296664490717,
+        -0.9918309833977901
+      ],
+      "sigma_3tracklet_maj_arcsec": 5.075043874350573,
+      "diff_uniform_wt_arcsec": [
+        -0.07039507504522102,
+        -0.00934403943659845
+      ],
+      "r_helio_au": 5.328873662296386,
+      "delta_au": 4.72794166280515,
+      "phase_deg": 8.928252156757488,
+      "pred_r_mag": 25.015009283901847,
+      "pred_band_mag": 25.015009283901847,
+      "offset_from_pointing_arcmin": [
+        7.011568867019402,
+        -5.418772585735283,
+        8.861444256602418
+      ]
+    },
+    {
+      "archive": "CFHT",
+      "frame_id": "696265p",
+      "obs_code": "T14",
+      "filter": "r.MP9601",
+      "exptime_s": 140.122,
+      "utc_mid_iso": "2003-03-27T07:10:22.955",
+      "jd_mid_utc": 2452725.7988767913,
+      "ra_deg": 132.7853305819732,
+      "dec_deg": 18.059625482541335,
+      "ra_hms": "08:51:08.479",
+      "dec_dms": "+18:03:34.65",
+      "vra_cosd_arcsec_hr": -4.952719677982557,
+      "vdec_arcsec_hr": 1.1237228418821132,
+      "total_rate_arcsec_hr": 5.078600716146452,
+      "trail_arcsec": 0.19767324709663145,
+      "sigma_ra_infl_arcsec": 0.2559148594270133,
+      "sigma_dec_infl_arcsec": 0.1001136355416815,
+      "err_ellipse_raw_arcsec": [
+        0.22346194777603487,
+        0.07742457213104677,
+        79.6117177003825
+      ],
+      "err_ellipse_infl_arcsec": [
+        0.2596563701121973,
+        0.0899651307845336,
+        79.6117177003825
+      ],
+      "search_window_arcsec": [
+        1.5,
+        1.5,
+        79.6117177003825
+      ],
+      "diff_3tracklet_arcsec": [
+        -0.9653162721555053,
+        -0.9298732802633936
+      ],
+      "sigma_3tracklet_maj_arcsec": 5.163615075567694,
+      "diff_uniform_wt_arcsec": [
+        -0.06985533920343429,
+        -0.008839431279739074
+      ],
+      "r_helio_au": 5.32949448902021,
+      "delta_au": 4.756729955751646,
+      "phase_deg": 9.141123712017809,
+      "pred_r_mag": 25.037346955360427,
+      "pred_band_mag": 25.037346955360427,
+      "offset_from_pointing_arcmin": [
+        6.395813784553525,
+        -5.180791047519904,
+        8.230858390517191
+      ]
+    },
+    {
+      "archive": "CFHT",
+      "frame_id": "696271p",
+      "obs_code": "T14",
+      "filter": "r.MP9601",
+      "exptime_s": 140.11,
+      "utc_mid_iso": "2003-03-27T07:32:07.226",
+      "jd_mid_utc": 2452725.8139725216,
+      "ra_deg": 132.7848068896769,
+      "dec_deg": 18.05973780515301,
+      "ra_hms": "08:51:08.354",
+      "dec_dms": "+18:03:35.06",
+      "vra_cosd_arcsec_hr": -4.941261486964142,
+      "vdec_arcsec_hr": 1.1085090647640072,
+      "total_rate_arcsec_hr": 5.064075180052035,
+      "trail_arcsec": 0.19709099263252522,
+      "sigma_ra_infl_arcsec": 0.2559403952013557,
+      "sigma_dec_infl_arcsec": 0.1000849191977312,
+      "err_ellipse_raw_arcsec": [
+        0.22347907733023545,
+        0.07741014921313644,
+        79.62034399475303
+      ],
+      "err_ellipse_infl_arcsec": [
+        0.25967627416257194,
+        0.08994837176784957,
+        79.62034399475303
+      ],
+      "search_window_arcsec": [
+        1.5,
+        1.5,
+        79.62034399475303
+      ],
+      "diff_3tracklet_arcsec": [
+        -0.9659387175522867,
+        -0.9294036018616225
+      ],
+      "sigma_3tracklet_maj_arcsec": 5.164341030022973,
+      "diff_uniform_wt_arcsec": [
+        -0.0698511495627993,
+        -0.00883559924744759
+      ],
+      "r_helio_au": 5.329499200652056,
+      "delta_au": 4.756951467371383,
+      "phase_deg": 9.142736274502628,
+      "pred_r_mag": 25.037517139548946,
+      "pred_band_mag": 25.037517139548946,
+      "offset_from_pointing_arcmin": [
+        6.365936177772948,
+        -5.172371690819446,
+        8.202351633980884
+      ]
+    },
+    {
+      "archive": "CFHT",
+      "frame_id": "696278p",
+      "obs_code": "T14",
+      "filter": "r.MP9601",
+      "exptime_s": 140.08,
+      "utc_mid_iso": "2003-03-27T07:59:33.675",
+      "jd_mid_utc": 2452725.833028648,
+      "ra_deg": 132.78414790008225,
+      "dec_deg": 18.059877425688956,
+      "ra_hms": "08:51:08.195",
+      "dec_dms": "+18:03:35.56",
+      "vra_cosd_arcsec_hr": -4.920979718837042,
+      "vdec_arcsec_hr": 1.0896100177006929,
+      "total_rate_arcsec_hr": 5.04016779322665,
+      "trail_arcsec": 0.19611852902088586,
+      "sigma_ra_infl_arcsec": 0.2559694281542385,
+      "sigma_dec_infl_arcsec": 0.10004899155820142,
+      "err_ellipse_raw_arcsec": [
+        0.22349814132630466,
+        0.07739180953321206,
+        79.63084787746327
+      ],
+      "err_ellipse_infl_arcsec": [
+        0.2596984259788809,
+        0.08992706158611359,
+        79.63084787746327
+      ],
+      "search_window_arcsec": [
+        1.5,
+        1.5,
+        79.63084787746327
+      ],
+      "diff_3tracklet_arcsec": [
+        -0.9667246447768831,
+        -0.9288103606678533
+      ],
+      "sigma_3tracklet_maj_arcsec": 5.165239825882579,
+      "diff_uniform_wt_arcsec": [
+        -0.06984602426130557,
+        -0.008830714079977042
+      ],
+      "r_helio_au": 5.3295051483013305,
+      "delta_au": 4.757231630334939,
+      "phase_deg": 9.144769106319874,
+      "pred_r_mag": 25.03773208799007,
+      "pred_band_mag": 25.03773208799007,
+      "offset_from_pointing_arcmin": [
+        6.328339727984709,
+        -5.1639944586626285,
+        8.16790808480898
+      ]
+    },
+    {
+      "archive": "CFHT",
+      "frame_id": "699840p",
+      "obs_code": "T14",
+      "filter": "r.MP9601",
+      "exptime_s": 140.095,
+      "utc_mid_iso": "2003-04-25T06:02:41.485",
+      "jd_mid_utc": 2452754.751869035,
+      "ra_deg": 133.15453315020181,
+      "dec_deg": 17.943205329991887,
+      "ra_hms": "08:52:37.088",
+      "dec_dms": "+17:56:35.54",
+      "vra_cosd_arcsec_hr": 7.47917902118344,
+      "vdec_arcsec_hr": -2.309467935418752,
+      "total_rate_arcsec_hr": 7.827628055524728,
+      "trail_arcsec": 0.30461432012187134,
+      "sigma_ra_infl_arcsec": 0.31586718563414795,
+      "sigma_dec_infl_arcsec": 0.08141312041359684,
+      "err_ellipse_raw_arcsec": [
+        0.27313427815480923,
+        0.06482484677996464,
+        95.75058879995026
+      ],
+      "err_ellipse_infl_arcsec": [
+        0.31737419245076004,
+        0.07532461152999106,
+        95.75058879995026
+      ],
+      "search_window_arcsec": [
+        1.5,
+        1.5,
+        95.75058879995026
+      ],
+      "diff_3tracklet_arcsec": [
+        -2.134536615935638,
+        -0.057725152824161796
+      ],
+      "sigma_3tracklet_maj_arcsec": 7.514671141718846,
+      "diff_uniform_wt_arcsec": [
+        -0.06278618529999659,
+        -6.07539618613373e-06
+      ],
+      "r_helio_au": 5.338414371990814,
+      "delta_au": 5.227175873989451,
+      "phase_deg": 10.833155308181162,
+      "pred_r_mag": 25.314008476116978,
+      "pred_band_mag": 25.314008476116978,
+      "offset_from_pointing_arcmin": [
+        -6.729186721749541,
+        -1.0560402004868763,
+        6.811547169418612
+      ]
+    },
+    {
+      "archive": "CFHT",
+      "frame_id": "699847p",
+      "obs_code": "T14",
+      "filter": "r.MP9601",
+      "exptime_s": 140.129,
+      "utc_mid_iso": "2003-04-25T06:28:57.420",
+      "jd_mid_utc": 2452754.770109032,
+      "ra_deg": 133.15549046901197,
+      "dec_deg": 17.94292352175941,
+      "ra_hms": "08:52:37.318",
+      "dec_dms": "+17:56:34.52",
+      "vra_cosd_arcsec_hr": 7.501285604338268,
+      "vdec_arcsec_hr": -2.3254457546784124,
+      "total_rate_arcsec_hr": 7.85346953109289,
+      "trail_arcsec": 0.30569411997847656,
+      "sigma_ra_infl_arcsec": 0.31591292938760973,
+      "sigma_dec_infl_arcsec": 0.08142903342507433,
+      "err_ellipse_raw_arcsec": [
+        0.2731779379931139,
+        0.06482077355904801,
+        95.75956908499275
+      ],
+      "err_ellipse_infl_arcsec": [
+        0.3174249239298629,
+        0.07531987856418457,
+        95.75956908499275
+      ],
+      "search_window_arcsec": [
+        1.5,
+        1.5,
+        95.75956908499275
+      ],
+      "diff_3tracklet_arcsec": [
+        -2.1352366382060928,
+        -0.0571947451703636
+      ],
+      "sigma_3tracklet_maj_arcsec": 7.516479758494109,
+      "diff_uniform_wt_arcsec": [
+        -0.06278257424162045,
+        2.2443487068812829e-07
+      ],
+      "r_helio_au": 5.338419916317169,
+      "delta_au": 5.2274910345869765,
+      "phase_deg": 10.8334711294163,
+      "pred_r_mag": 25.31415400697513,
+      "pred_band_mag": 25.31415400697513,
+      "offset_from_pointing_arcmin": [
+        -6.674551927223772,
+        -1.0695886944353816,
+        6.759708825420704
+      ]
+    },
+    {
+      "archive": "CFHT",
+      "frame_id": "699854p",
+      "obs_code": "T14",
+      "filter": "r.MP9601",
+      "exptime_s": 140.145,
+      "utc_mid_iso": "2003-04-25T06:55:13.641",
+      "jd_mid_utc": 2452754.788352324,
+      "ra_deg": 133.15645111433565,
+      "dec_deg": 17.942639755076087,
+      "ra_hms": "08:52:37.548",
+      "dec_dms": "+17:56:33.50",
+      "vra_cosd_arcsec_hr": 7.528499031172117,
+      "vdec_arcsec_hr": -2.34080511825141,
+      "total_rate_arcsec_hr": 7.884013334843588,
+      "trail_arcsec": 0.3069180691143485,
+      "sigma_ra_infl_arcsec": 0.3159537721920341,
+      "sigma_dec_infl_arcsec": 0.0814443609054325,
+      "err_ellipse_raw_arcsec": [
+        0.2732172857192648,
+        0.06481663510489777,
+        95.76837418806788
+      ],
+      "err_ellipse_infl_arcsec": [
+        0.3174706448583976,
+        0.07531506979923276,
+        95.76837418806788
+      ],
+      "search_window_arcsec": [
+        1.5,
+        1.5,
+        95.76837418806788
+      ],
+      "diff_3tracklet_arcsec": [
+        -2.135937006832349,
+        -0.056664003115258765
+      ],
+      "sigma_3tracklet_maj_arcsec": 7.518322314865065,
+      "diff_uniform_wt_arcsec": [
+        -0.06277895656412034,
+        6.525660012357548e-06
+      ],
+      "r_helio_au": 5.338425461548992,
+      "delta_au": 5.227806729264507,
+      "phase_deg": 10.833783369315213,
+      "pred_r_mag": 25.31429961190869,
+      "pred_band_mag": 25.31429961190869,
+      "offset_from_pointing_arcmin": [
+        -6.619727147947286,
+        -1.0866146954348466,
+        6.708317151835121
+      ]
+    },
+    {
+      "archive": "CFHT",
+      "frame_id": "700090p",
+      "obs_code": "T14",
+      "filter": "r.MP9601",
+      "exptime_s": 140.134,
+      "utc_mid_iso": "2003-04-27T07:25:10.038",
+      "jd_mid_utc": 2452756.8091439605,
+      "ra_deg": 133.2737912472484,
+      "dec_deg": 17.91040427125631,
+      "ra_hms": "08:53:05.710",
+      "dec_dms": "+17:54:37.46",
+      "vra_cosd_arcsec_hr": 8.35728506314849,
+      "vdec_arcsec_hr": -2.5800230126407087,
+      "total_rate_arcsec_hr": 8.746469709115816,
+      "trail_arcsec": 0.3404660517270099,
+      "sigma_ra_infl_arcsec": 0.3209563247655653,
+      "sigma_dec_infl_arcsec": 0.08339636831476749,
+      "err_ellipse_raw_arcsec": [
+        0.27803664063679984,
+        0.06436338692753638,
+        96.74249369427898
+      ],
+      "err_ellipse_infl_arcsec": [
+        0.32307059696041596,
+        0.07478840842504846,
+        96.74249369427898
+      ],
+      "search_window_arcsec": [
+        1.5,
+        1.5,
+        96.74249369427898
+      ],
+      "diff_3tracklet_arcsec": [
+        -2.2137701849013323,
+        0.0019651944711540636
+      ],
+      "sigma_3tracklet_maj_arcsec": 7.724622341668945,
+      "diff_uniform_wt_arcsec": [
+        -0.062384790659225246,
+        0.0007119807847288939
+      ],
+      "r_helio_au": 5.3390391048912855,
+      "delta_au": 5.262619813756222,
+      "phase_deg": 10.857958030242383,
+      "pred_r_mag": 25.329906938082615,
+      "pred_band_mag": 25.329906938082615,
+      "offset_from_pointing_arcmin": [
+        -7.6668557113413875,
+        -0.7757237246212867,
+        7.705999208114959
+      ]
+    },
+    {
+      "archive": "CFHT",
+      "frame_id": "700097p",
+      "obs_code": "T14",
+      "filter": "r.MP9601",
+      "exptime_s": 140.125,
+      "utc_mid_iso": "2003-04-27T07:52:01.048",
+      "jd_mid_utc": 2452756.8277899087,
+      "ra_deg": 133.27488551190035,
+      "dec_deg": 17.91008271862511,
+      "ra_hms": "08:53:05.973",
+      "dec_dms": "+17:54:36.30",
+      "vra_cosd_arcsec_hr": 8.396196834648483,
+      "vdec_arcsec_hr": -2.5933335383143685,
+      "total_rate_arcsec_hr": 8.787576464936583,
+      "trail_arcsec": 0.3420442089303441,
+      "sigma_ra_infl_arcsec": 0.32100320187515896,
+      "sigma_dec_infl_arcsec": 0.0834162337321987,
+      "err_ellipse_raw_arcsec": [
+        0.278082111503489,
+        0.06435915675466429,
+        96.75136028148417
+      ],
+      "err_ellipse_infl_arcsec": [
+        0.3231234328025263,
+        0.07478349308557414,
+        96.75136028148417
+      ],
+      "search_window_arcsec": [
+        1.5,
+        1.5,
+        96.75136028148417
+      ],
+      "diff_3tracklet_arcsec": [
+        -2.214480455253997,
+        0.0025053621385495717
+      ],
+      "sigma_3tracklet_maj_arcsec": 7.726489553389902,
+      "diff_uniform_wt_arcsec": [
+        -0.062381350956314044,
+        0.0007185479987015242
+      ],
+      "r_helio_au": 5.339044761497647,
+      "delta_au": 5.262944279379169,
+      "phase_deg": 10.858161276487069,
+      "pred_r_mag": 25.330051061073007,
+      "pred_band_mag": 25.330051061073007,
+      "offset_from_pointing_arcmin": [
+        -7.604395402358527,
+        -0.7983768824934856,
+        7.646190887096105
+      ]
+    },
+    {
+      "archive": "CFHT",
+      "frame_id": "700104p",
+      "obs_code": "T14",
+      "filter": "r.MP9601",
+      "exptime_s": 140.112,
+      "utc_mid_iso": "2003-04-27T08:18:35.657",
+      "jd_mid_utc": 2452756.8462460334,
+      "ra_deg": 133.27597390637618,
+      "dec_deg": 17.909762882783767,
+      "ra_hms": "08:53:06.234",
+      "dec_dms": "+17:54:35.15",
+      "vra_cosd_arcsec_hr": 8.438732121054235,
+      "vdec_arcsec_hr": -2.6053067414153475,
+      "total_rate_arcsec_hr": 8.831750847242962,
+      "trail_arcsec": 0.34373174297469605,
+      "sigma_ra_infl_arcsec": 0.3210487813275141,
+      "sigma_dec_infl_arcsec": 0.0834358139211131,
+      "err_ellipse_raw_arcsec": [
+        0.27812640179233333,
+        0.06435495762498057,
+        96.76011012479688
+      ],
+      "err_ellipse_infl_arcsec": [
+        0.32317489684706274,
+        0.07477861381739379,
+        96.76011012479688
+      ],
+      "search_window_arcsec": [
+        1.5,
+        1.5,
+        96.76011012479688
+      ],
+      "diff_3tracklet_arcsec": [
+        -2.2151836903977573,
+        0.0030401854601791456
+      ],
+      "sigma_3tracklet_maj_arcsec": 7.728372164986676,
+      "diff_uniform_wt_arcsec": [
+        -0.062377820965924535,
+        0.0007250174476780558
+      ],
+      "r_helio_au": 5.339050360418008,
+      "delta_au": 5.263265819483502,
+      "phase_deg": 10.858356989645054,
+      "pred_r_mag": 25.33019365084333,
+      "pred_band_mag": 25.33019365084333,
+      "offset_from_pointing_arcmin": [
+        -7.542269936629809,
+        -0.8142070329739681,
+        7.586090487829295
+      ]
+    },
+    {
+      "archive": "CFHT",
+      "frame_id": "704286p",
+      "obs_code": "T14",
+      "filter": "r.MP9601",
+      "exptime_s": 160.056,
+      "utc_mid_iso": "2003-06-02T06:13:36.165",
+      "jd_mid_utc": 2452792.75944635,
+      "ra_deg": 136.98681549847268,
+      "dec_deg": 16.873548752466498,
+      "ra_hms": "09:07:56.836",
+      "dec_dms": "+16:52:24.78",
+      "vra_cosd_arcsec_hr": 19.76918847748501,
+      "vdec_arcsec_hr": -6.086560694299692,
+      "total_rate_arcsec_hr": 20.684947042323316,
+      "trail_arcsec": 0.9196527455016947,
+      "sigma_ra_infl_arcsec": 0.41449445986136,
+      "sigma_dec_infl_arcsec": 0.15626314925590826,
+      "err_ellipse_raw_arcsec": [
+        0.377271436062166,
+        0.05475546288338803,
+        109.21151634741027
+      ],
+      "err_ellipse_infl_arcsec": [
+        0.4383785812746046,
+        0.06362427642653191,
+        109.21151634741027
+      ],
+      "search_window_arcsec": [
+        1.5343250344611161,
+        1.5,
+        109.21151634741027
+      ],
+      "diff_3tracklet_arcsec": [
+        -3.469566069523367,
+        1.0000525094753243
+      ],
+      "sigma_3tracklet_maj_arcsec": 11.518862223713398,
+      "diff_uniform_wt_arcsec": [
+        -0.058371460214868415,
+        0.014742864260597344
+      ],
+      "r_helio_au": 5.3497538030491025,
+      "delta_au": 5.862154419726676,
+      "phase_deg": 9.603982930930524,
+      "pred_r_mag": 25.518426735946697,
+      "pred_band_mag": 25.518426735946697,
+      "offset_from_pointing_arcmin": [
+        22.137960741541022,
+        7.7662651479898415,
+        23.46069436617112
+      ]
+    },
+    {
+      "archive": "CFHT",
+      "frame_id": "704291p",
+      "obs_code": "T14",
+      "filter": "r.MP9601",
+      "exptime_s": 160.036,
+      "utc_mid_iso": "2003-06-02T06:43:54.512",
+      "jd_mid_utc": 2452792.7804920343,
+      "ra_deg": 136.98971726364772,
+      "dec_deg": 16.8726940646567,
+      "ra_hms": "09:07:57.532",
+      "dec_dms": "+16:52:21.70",
+      "vra_cosd_arcsec_hr": 19.814533576990478,
+      "vdec_arcsec_hr": -6.096498718207499,
+      "total_rate_arcsec_hr": 20.73120926272244,
+      "trail_arcsec": 0.9215943904358468,
+      "sigma_ra_infl_arcsec": 0.41454756249842795,
+      "sigma_dec_infl_arcsec": 0.15631605846571123,
+      "err_ellipse_raw_arcsec": [
+        0.3773317158979791,
+        0.05474969116423645,
+        109.21673286619968
+      ],
+      "err_ellipse_infl_arcsec": [
+        0.43844862471382967,
+        0.06361756985452219,
+        109.21673286619968
+      ],
+      "search_window_arcsec": [
+        1.5345701864984038,
+        1.5,
+        109.21673286619968
+      ],
+      "diff_3tracklet_arcsec": [
+        -3.4702125498809173,
+        1.0006126667718718
+      ],
+      "sigma_3tracklet_maj_arcsec": 11.520995748473673,
+      "diff_uniform_wt_arcsec": [
+        -0.05837073157289561,
+        0.01475178110865727
+      ],
+      "r_helio_au": 5.349759960920919,
+      "delta_au": 5.862482078067769,
+      "phase_deg": 9.602474675530722,
+      "pred_r_mag": 25.518488934659153,
+      "pred_band_mag": 25.518488934659153,
+      "offset_from_pointing_arcmin": [
+        22.306968592703495,
+        7.7266238794019415,
+        23.607235424115302
+      ]
+    },
+    {
+      "archive": "CFHT",
+      "frame_id": "704295p",
+      "obs_code": "T14",
+      "filter": "r.MP9601",
+      "exptime_s": 160.045,
+      "utc_mid_iso": "2003-06-02T07:05:10.541",
+      "jd_mid_utc": 2452792.795260886,
+      "ra_deg": 136.99175766965544,
+      "dec_deg": 16.8720935063024,
+      "ra_hms": "09:07:58.022",
+      "dec_dms": "+16:52:19.54",
+      "vra_cosd_arcsec_hr": 19.848404440195193,
+      "vdec_arcsec_hr": -6.102514609736431,
+      "total_rate_arcsec_hr": 20.765351992769272,
+      "trail_arcsec": 0.9231640999118771,
+      "sigma_ra_infl_arcsec": 0.4145840684300048,
+      "sigma_dec_infl_arcsec": 0.15635298769745898,
+      "err_ellipse_raw_arcsec": [
+        0.37737333869509604,
+        0.054745644967397214,
+        109.22039792131744
+      ],
+      "err_ellipse_infl_arcsec": [
+        0.43849698920953406,
+        0.06361286828991797,
+        109.22039792131744
+      ],
+      "search_window_arcsec": [
+        1.5347394622333692,
+        1.5,
+        109.22039792131744
+      ],
+      "diff_3tracklet_arcsec": [
+        -3.4706663513457863,
+        1.001005838001845
+      ],
+      "sigma_3tracklet_maj_arcsec": 11.522511071919002,
+      "diff_uniform_wt_arcsec": [
+        -0.058370217151803974,
+        0.014758039219486818
+      ],
+      "r_helio_au": 5.349764282138362,
+      "delta_au": 5.862712196746849,
+      "phase_deg": 9.601412139659379,
+      "pred_r_mag": 25.518532476332137,
+      "pred_band_mag": 25.518532476332137,
+      "offset_from_pointing_arcmin": [
+        22.421897427405238,
+        7.683930378143913,
+        23.701988741479997
+      ]
+    },
+    {
+      "archive": "CFHT",
+      "frame_id": "931246p",
+      "obs_code": "T14",
+      "filter": "r.MP9601",
+      "exptime_s": 180.063,
+      "utc_mid_iso": "2007-07-29T05:52:52.902",
+      "jd_mid_utc": 2454310.745056731,
+      "ra_deg": 245.85490645858172,
+      "dec_deg": -21.499822557451022,
+      "ra_hms": "16:23:25.178",
+      "dec_dms": "-21:29:59.36",
+      "vra_cosd_arcsec_hr": -4.3176028500269155,
+      "vdec_arcsec_hr": 0.5765776303121584,
+      "total_rate_arcsec_hr": 4.355931144352138,
+      "trail_arcsec": 0.21787278601263307,
+      "sigma_ra_infl_arcsec": 0.2880541248358634,
+      "sigma_dec_infl_arcsec": 0.14834047426404606,
+      "err_ellipse_raw_arcsec": [
+        0.24915777000023767,
+        0.12519270156963996,
+        83.33801858549273
+      ],
+      "err_ellipse_infl_arcsec": [
+        0.2895141780843713,
+        0.14547032627985765,
+        83.33801858549273
+      ],
+      "search_window_arcsec": [
+        1.5,
+        1.5,
+        83.33801858549273
+      ],
+      "diff_3tracklet_arcsec": [
+        -1.0674599867135164,
+        1.125529187854113
+      ],
+      "sigma_3tracklet_maj_arcsec": 3.4045379458619918,
+      "diff_uniform_wt_arcsec": [
+        0.10071455111359667,
+        0.007727005134938736
+      ],
+      "r_helio_au": 5.3018921538703125,
+      "delta_au": 4.722661532698161,
+      "phase_deg": 9.105161932234752,
+      "pred_r_mag": 25.00896438032276,
+      "pred_band_mag": 25.00896438032276,
+      "offset_from_pointing_arcmin": [
+        -5.773799311429967,
+        -23.089353447061427,
+        23.80031514690502
+      ]
+    },
+    {
+      "archive": "CFHT",
+      "frame_id": "931262p",
+      "obs_code": "T14",
+      "filter": "r.MP9601",
+      "exptime_s": 180.066,
+      "utc_mid_iso": "2007-07-29T06:53:59.088",
+      "jd_mid_utc": 2454310.7874894487,
+      "ra_deg": 245.85359621613748,
+      "dec_deg": -21.499653521267906,
+      "ra_hms": "16:23:24.863",
+      "dec_dms": "-21:29:58.75",
+      "vra_cosd_arcsec_hr": -4.2957751762585,
+      "vdec_arcsec_hr": 0.6184703975833372,
+      "total_rate_arcsec_hr": 4.340067971546717,
+      "trail_arcsec": 0.21708296649014755,
+      "sigma_ra_infl_arcsec": 0.28799342295260005,
+      "sigma_dec_infl_arcsec": 0.1483667220161908,
+      "err_ellipse_raw_arcsec": [
+        0.2491159838387908,
+        0.12519546046900915,
+        83.30931388654703
+      ],
+      "err_ellipse_infl_arcsec": [
+        0.289465623764004,
+        0.14547353204174607,
+        83.30931388654703
+      ],
+      "search_window_arcsec": [
+        1.5,
+        1.5,
+        83.30931388654703
+      ],
+      "diff_3tracklet_arcsec": [
+        -1.066055870705869,
+        1.125753832400278
+      ],
+      "sigma_3tracklet_maj_arcsec": 3.404649968952016,
+      "diff_uniform_wt_arcsec": [
+        0.10069457853576559,
+        0.007747185536288725
+      ],
+      "r_helio_au": 5.301878010260667,
+      "delta_au": 4.723162410874934,
+      "phase_deg": 9.109823943502814,
+      "pred_r_mag": 25.00938327199445,
+      "pred_band_mag": 25.00938327199445,
+      "offset_from_pointing_arcmin": [
+        -5.8469505507862385,
+        -23.07921127607443,
+        23.808335176341515
+      ]
+    },
+    {
+      "archive": "CFHT",
+      "frame_id": "931278p",
+      "obs_code": "T14",
+      "filter": "r.MP9601",
+      "exptime_s": 180.054,
+      "utc_mid_iso": "2007-07-29T07:56:03.976",
+      "jd_mid_utc": 2454310.830601579,
+      "ra_deg": 245.8522769148676,
+      "dec_deg": -21.4994698346039,
+      "ra_hms": "16:23:24.546",
+      "dec_dms": "-21:29:58.09",
+      "vra_cosd_arcsec_hr": -4.240492067748773,
+      "vdec_arcsec_hr": 0.6591363859200783,
+      "total_rate_arcsec_hr": 4.291413957180553,
+      "trail_arcsec": 0.21463506906838536,
+      "sigma_ra_infl_arcsec": 0.28793264089295895,
+      "sigma_dec_infl_arcsec": 0.14839321907118705,
+      "err_ellipse_raw_arcsec": [
+        0.24907437184444298,
+        0.12519796702433736,
+        83.28008158057226
+      ],
+      "err_ellipse_infl_arcsec": [
+        0.2894172718208073,
+        0.14547644458710107,
+        83.28008158057226
+      ],
+      "search_window_arcsec": [
+        1.5,
+        1.5,
+        83.28008158057226
+      ],
+      "diff_3tracklet_arcsec": [
+        -1.0646281195571774,
+        1.1259821414455473
+      ],
+      "sigma_3tracklet_maj_arcsec": 3.404788655368106,
+      "diff_uniform_wt_arcsec": [
+        0.10067410235673828,
+        0.0077677131542941424
+      ],
+      "r_helio_au": 5.30186363977698,
+      "delta_au": 4.723674252327603,
+      "phase_deg": 9.114553186803988,
+      "pred_r_mag": 25.009809851839723,
+      "pred_band_mag": 25.009809851839723,
+      "offset_from_pointing_arcmin": [
+        -5.920608267641862,
+        -23.068190076234103,
+        23.81585597143497
+      ]
+    },
+    {
+      "archive": "CFHT",
+      "frame_id": "934680p",
+      "obs_code": "T14",
+      "filter": "g.MP9401",
+      "exptime_s": 110.058,
+      "utc_mid_iso": "2007-08-09T07:46:44.764",
+      "jd_mid_utc": 2454321.82412921,
+      "ra_deg": 245.75314158840237,
+      "dec_deg": -21.486356321073625,
+      "ra_hms": "16:23:00.754",
+      "dec_dms": "-21:29:10.88",
+      "vra_cosd_arcsec_hr": 0.9428997186708273,
+      "vdec_arcsec_hr": -0.14836341806301334,
+      "total_rate_arcsec_hr": 0.9545006984224086,
+      "trail_arcsec": 0.029180677185270402,
+      "sigma_ra_infl_arcsec": 0.2745909134737747,
+      "sigma_dec_infl_arcsec": 0.15505017081233563,
+      "err_ellipse_raw_arcsec": [
+        0.24223659022792096,
+        0.12235831769102029,
+        75.24802971132762
+      ],
+      "err_ellipse_infl_arcsec": [
+        0.2814719658220182,
+        0.14217685355776113,
+        75.24802971132762
+      ],
+      "search_window_arcsec": [
+        1.5,
+        1.5,
+        75.24802971132762
+      ],
+      "diff_3tracklet_arcsec": [
+        -0.6891283650318057,
+        1.174232900456218
+      ],
+      "sigma_3tracklet_maj_arcsec": 3.5441964072205954,
+      "diff_uniform_wt_arcsec": [
+        0.09588266025560636,
+        0.012977079558140758
+      ],
+      "r_helio_au": 5.29818575320114,
+      "delta_au": 4.861017497670882,
+      "phase_deg": 10.103039846057671,
+      "pred_r_mag": 25.11095737397534,
+      "pred_band_mag": 25.61095737397534,
+      "offset_from_pointing_arcmin": [
+        -11.455895795242844,
+        -22.279699264417587,
+        25.052396048768514
+      ]
+    },
+    {
+      "archive": "CFHT",
+      "frame_id": "934982p",
+      "obs_code": "T14",
+      "filter": "g.MP9401",
+      "exptime_s": 110.04,
+      "utc_mid_iso": "2007-08-11T07:32:51.703",
+      "jd_mid_utc": 2454323.8144873055,
+      "ra_deg": 245.77863298526944,
+      "dec_deg": -21.490512017169202,
+      "ra_hms": "16:23:06.872",
+      "dec_dms": "-21:29:25.84",
+      "vra_cosd_arcsec_hr": 1.8742645677045404,
+      "vdec_arcsec_hr": -0.3035893487322028,
+      "total_rate_arcsec_hr": 1.8986927509253124,
+      "trail_arcsec": 0.058036708419950386,
+      "sigma_ra_infl_arcsec": 0.27280697078600513,
+      "sigma_dec_infl_arcsec": 0.15621955446318514,
+      "err_ellipse_raw_arcsec": [
+        0.24195024530566722,
+        0.12106417301733247,
+        73.7931128380385
+      ],
+      "err_ellipse_infl_arcsec": [
+        0.28113924124026085,
+        0.14067309458799415,
+        73.7931128380385
+      ],
+      "search_window_arcsec": [
+        1.5,
+        1.5,
+        73.7931128380385
+      ],
+      "diff_3tracklet_arcsec": [
+        -0.6192786587363437,
+        1.1810934341141888
+      ],
+      "sigma_3tracklet_maj_arcsec": 3.5940103285240625,
+      "diff_uniform_wt_arcsec": [
+        0.0951032433162525,
+        0.013907140949243058
+      ],
+      "r_helio_au": 5.297517054180897,
+      "delta_au": 4.887260629683812,
+      "phase_deg": 10.242389825273403,
+      "pred_r_mag": 25.127953189653887,
+      "pred_band_mag": 25.627953189653887,
+      "offset_from_pointing_arcmin": [
+        -10.0324172767948,
+        -22.529041030152186,
+        24.66185488064536
+      ]
+    },
+    {
+      "archive": "CFHT",
+      "frame_id": "935287p",
+      "obs_code": "T14",
+      "filter": "g.MP9401",
+      "exptime_s": 110.047,
+      "utc_mid_iso": "2007-08-13T07:26:11.986",
+      "jd_mid_utc": 2454325.809860946,
+      "ra_deg": 245.81755507654125,
+      "dec_deg": -21.496680514456795,
+      "ra_hms": "16:23:16.213",
+      "dec_dms": "-21:29:48.05",
+      "vra_cosd_arcsec_hr": 2.8129689879696462,
+      "vdec_arcsec_hr": -0.453696212758814,
+      "total_rate_arcsec_hr": 2.849321810668403,
+      "trail_arcsec": 0.08709981036072936,
+      "sigma_ra_infl_arcsec": 0.2712449287108455,
+      "sigma_dec_infl_arcsec": 0.15738193628342478,
+      "err_ellipse_raw_arcsec": [
+        0.2419679916229215,
+        0.1195345412437105,
+        72.3776388135382
+      ],
+      "err_ellipse_infl_arcsec": [
+        0.2811598619516033,
+        0.13889570636642082,
+        72.3776388135382
+      ],
+      "search_window_arcsec": [
+        1.5,
+        1.5,
+        72.3776388135382
+      ],
+      "diff_3tracklet_arcsec": [
+        -0.5487115098419006,
+        1.1874620221519194
+      ],
+      "sigma_3tracklet_maj_arcsec": 3.6515820494661555,
+      "diff_uniform_wt_arcsec": [
+        0.09435146822920319,
+        0.01483431158391113
+      ],
+      "r_helio_au": 5.296845813648119,
+      "delta_au": 4.913908066826002,
+      "phase_deg": 10.369880205333645,
+      "pred_r_mag": 25.144564941202724,
+      "pred_band_mag": 25.644564941202724,
+      "offset_from_pointing_arcmin": [
+        -7.859114530319965,
+        -22.90083086740779,
+        24.211851139850992
+      ]
+    },
+    {
+      "archive": "CFHT",
+      "frame_id": "1214581p",
+      "obs_code": "T14",
+      "filter": "r.MP9601",
+      "exptime_s": 180.062,
+      "utc_mid_iso": "2010-07-08T12:26:28.198",
+      "jd_mid_utc": 2455386.0183819253,
+      "ra_deg": 4.481278170479455,
+      "dec_deg": 1.0352697189255866,
+      "ra_hms": "00:17:55.507",
+      "dec_dms": "+01:02:06.97",
+      "vra_cosd_arcsec_hr": 5.534271170722822,
+      "vdec_arcsec_hr": 2.0737198381350908,
+      "total_rate_arcsec_hr": 5.910031417697268,
+      "trail_arcsec": 0.29560335475927935,
+      "sigma_ra_infl_arcsec": 0.5063876614010356,
+      "sigma_dec_infl_arcsec": 0.13352721909461462,
+      "err_ellipse_raw_arcsec": [
+        0.4433706181806125,
+        0.08093131425896652,
+        79.2137399652593
+      ],
+      "err_ellipse_infl_arcsec": [
+        0.5151839338953675,
+        0.0940398644960994,
+        79.2137399652593
+      ],
+      "search_window_arcsec": [
+        1.8031437686337863,
+        1.5,
+        79.2137399652593
+      ],
+      "diff_3tracklet_arcsec": [
+        -4.548547098139361,
+        -1.1314442996097185
+      ],
+      "sigma_3tracklet_maj_arcsec": 14.566312336726828,
+      "diff_uniform_wt_arcsec": [
+        -0.06755944797028043,
+        0.016957699878705768
+      ],
+      "r_helio_au": 4.966949126614501,
+      "delta_au": 4.7119250781043736,
+      "phase_deg": 11.494822776680195,
+      "pred_r_mag": 24.957659234320246,
+      "pred_band_mag": 24.957659234320246,
+      "offset_from_pointing_arcmin": [
+        -21.374800032565105,
+        25.6978631355352,
+        33.425473013329885
+      ]
+    },
+    {
+      "archive": "CFHT",
+      "frame_id": "1214583p",
+      "obs_code": "T14",
+      "filter": "r.MP9601",
+      "exptime_s": 180.068,
+      "utc_mid_iso": "2010-07-08T12:34:04.972",
+      "jd_mid_utc": 2455386.0236686603,
+      "ra_deg": 4.481473018585074,
+      "dec_deg": 1.0353427847621084,
+      "ra_hms": "00:17:55.554",
+      "dec_dms": "+01:02:07.23",
+      "vra_cosd_arcsec_hr": 5.520815062440448,
+      "vdec_arcsec_hr": 2.0724589145135752,
+      "total_rate_arcsec_hr": 5.896989478201238,
+      "trail_arcsec": 0.2949608614890946,
+      "sigma_ra_infl_arcsec": 0.5064129096734342,
+      "sigma_dec_infl_arcsec": 0.13354449826359524,
+      "err_ellipse_raw_arcsec": [
+        0.4433957964798911,
+        0.08093149943304616,
+        79.21160255956863
+      ],
+      "err_ellipse_infl_arcsec": [
+        0.5152131903565295,
+        0.09404007966306557,
+        79.21160255956863
+      ],
+      "search_window_arcsec": [
+        1.8032461662478532,
+        1.5,
+        79.21160255956863
+      ],
+      "diff_3tracklet_arcsec": [
+        -4.54881400490723,
+        -1.131650331312617
+      ],
+      "sigma_3tracklet_maj_arcsec": 14.567157682122485,
+      "diff_uniform_wt_arcsec": [
+        -0.06756108671478273,
+        0.01695468290483504
+      ],
+      "r_helio_au": 4.966948360475856,
+      "delta_au": 4.7118500641989485,
+      "phase_deg": 11.494584595429068,
+      "pred_r_mag": 24.95761520868842,
+      "pred_band_mag": 24.95761520868842,
+      "offset_from_pointing_arcmin": [
+        -21.363110562296395,
+        25.702247085726505,
+        33.42137038112944
+      ]
+    },
+    {
+      "archive": "CFHT",
+      "frame_id": "1214585p",
+      "obs_code": "T14",
+      "filter": "r.MP9601",
+      "exptime_s": 180.068,
+      "utc_mid_iso": "2010-07-08T12:41:44.560",
+      "jd_mid_utc": 2455386.02898796,
+      "ra_deg": 4.4816685945145815,
+      "dec_deg": 1.0354162556668405,
+      "ra_hms": "00:17:55.600",
+      "dec_dms": "+01:02:07.50",
+      "vra_cosd_arcsec_hr": 5.507636787404586,
+      "vdec_arcsec_hr": 2.0711820658227964,
+      "total_rate_arcsec_hr": 5.884204120504173,
+      "trail_arcsec": 0.29432135210304045,
+      "sigma_ra_infl_arcsec": 0.5064390804218171,
+      "sigma_dec_infl_arcsec": 0.13356200043034444,
+      "err_ellipse_raw_arcsec": [
+        0.44342182046391354,
+        0.08093159979292702,
+        79.20944026284822
+      ],
+      "err_ellipse_infl_arcsec": [
+        0.5152434294790932,
+        0.09404019627836688,
+        79.20944026284822
+      ],
+      "search_window_arcsec": [
+        1.8033520031768262,
+        1.5,
+        79.20944026284822
+      ],
+      "diff_3tracklet_arcsec": [
+        -4.549082734188225,
+        -1.1318577375575956
+      ],
+      "sigma_3tracklet_maj_arcsec": 14.568102533876981,
+      "diff_uniform_wt_arcsec": [
+        -0.06756272708728987,
+        0.016951650195551338
+      ],
+      "r_helio_au": 4.966947589633319,
+      "delta_au": 4.711774621075339,
+      "phase_deg": 11.494344504154817,
+      "pred_r_mag": 24.957570909431514,
+      "pred_band_mag": 24.957570909431514,
+      "offset_from_pointing_arcmin": [
+        -21.3513774274999,
+        25.706655340010432,
+        33.41726270689506
+      ]
+    },
+    {
+      "archive": "CFHT",
+      "frame_id": "1214587p",
+      "obs_code": "T14",
+      "filter": "r.MP9601",
+      "exptime_s": 180.062,
+      "utc_mid_iso": "2010-07-08T12:49:22.416",
+      "jd_mid_utc": 2455386.0342872255,
+      "ra_deg": 4.481862975650239,
+      "dec_deg": 1.0354894047084704,
+      "ra_hms": "00:17:55.647",
+      "dec_dms": "+01:02:07.76",
+      "vra_cosd_arcsec_hr": 5.494883705953942,
+      "vdec_arcsec_hr": 2.069903744390089,
+      "total_rate_arcsec_hr": 5.871818155648064,
+      "trail_arcsec": 0.2936920335395283,
+      "sigma_ra_infl_arcsec": 0.5064664054916689,
+      "sigma_dec_infl_arcsec": 0.13357972522562658,
+      "err_ellipse_raw_arcsec": [
+        0.4434488837595047,
+        0.08093162848530813,
+        79.20725978968609
+      ],
+      "err_ellipse_infl_arcsec": [
+        0.5152748762518723,
+        0.09404022961809028,
+        79.20725978968609
+      ],
+      "search_window_arcsec": [
+        1.803462066881553,
+        1.5,
+        79.20725978968609
+      ],
+      "diff_3tracklet_arcsec": [
+        -4.549350124273782,
+        -1.132064248381237
+      ],
+      "sigma_3tracklet_maj_arcsec": 14.568996041527923,
+      "diff_uniform_wt_arcsec": [
+        -0.06756423662292227,
+        0.01694868218971024
+      ],
+      "r_helio_au": 4.966946821709253,
+      "delta_au": 4.711699495896028,
+      "phase_deg": 11.494104887824156,
+      "pred_r_mag": 24.957526775542128,
+      "pred_band_mag": 24.957526775542128,
+      "offset_from_pointing_arcmin": [
+        -21.339715971303832,
+        25.711044282508226,
+        33.413190147500416
+      ]
+    },
+    {
+      "archive": "CFHT",
+      "frame_id": "1214589p",
+      "obs_code": "T14",
+      "filter": "r.MP9601",
+      "exptime_s": 180.068,
+      "utc_mid_iso": "2010-07-08T12:57:01.307",
+      "jd_mid_utc": 2455386.0395984603,
+      "ra_deg": 4.482057350513863,
+      "dec_deg": 1.0355626735524268,
+      "ra_hms": "00:17:55.694",
+      "dec_dms": "+01:02:08.03",
+      "vra_cosd_arcsec_hr": 5.482487117780859,
+      "vdec_arcsec_hr": 2.0686154219893282,
+      "total_rate_arcsec_hr": 5.85976405333228,
+      "trail_arcsec": 0.2930988870987325,
+      "sigma_ra_infl_arcsec": 0.5064902458477997,
+      "sigma_dec_infl_arcsec": 0.13359677380076262,
+      "err_ellipse_raw_arcsec": [
+        0.4434728016217149,
+        0.08093191469407872,
+        79.20514233783209
+      ],
+      "err_ellipse_infl_arcsec": [
+        0.5153026681213342,
+        0.0940405621844677,
+        79.20514233783209
+      ],
+      "search_window_arcsec": [
+        1.8035593384246695,
+        1.5,
+        79.20514233783209
+      ],
+      "diff_3tracklet_arcsec": [
+        -4.549618167157728,
+        -1.1322712740394536
+      ],
+      "sigma_3tracklet_maj_arcsec": 14.56984650325506,
+      "diff_uniform_wt_arcsec": [
+        -0.06756600119331682,
+        0.016945597598727602
+      ],
+      "r_helio_au": 4.966946052065952,
+      "delta_au": 4.71162423589978,
+      "phase_deg": 11.493864313178058,
+      "pred_r_mag": 24.95748254144912,
+      "pred_band_mag": 24.95748254144912,
+      "offset_from_pointing_arcmin": [
+        -21.32805489106633,
+        25.71544041314561,
+        33.40912751148076
+      ]
+    },
+    {
+      "archive": "CFHT",
+      "frame_id": "1214591p",
+      "obs_code": "T14",
+      "filter": "r.MP9601",
+      "exptime_s": 180.063,
+      "utc_mid_iso": "2010-07-08T13:04:37.661",
+      "jd_mid_utc": 2455386.044880331,
+      "ra_deg": 4.482250222305461,
+      "dec_deg": 1.035635491971257,
+      "ra_hms": "00:17:55.740",
+      "dec_dms": "+01:02:08.29",
+      "vra_cosd_arcsec_hr": 5.4705551851126994,
+      "vdec_arcsec_hr": 2.067328474344876,
+      "total_rate_arcsec_hr": 5.848146805117032,
+      "trail_arcsec": 0.29250968282494116,
+      "sigma_ra_infl_arcsec": 0.5065162351253619,
+      "sigma_dec_infl_arcsec": 0.1336141617507403,
+      "err_ellipse_raw_arcsec": [
+        0.4434986479432627,
+        0.0809320099182674,
+        79.20299516174907
+      ],
+      "err_ellipse_infl_arcsec": [
+        0.5153327008052013,
+        0.09404067283224209,
+        79.20299516174907
+      ],
+      "search_window_arcsec": [
+        1.8036644528182046,
+        1.5,
+        79.20299516174907
+      ],
+      "diff_3tracklet_arcsec": [
+        -4.549884784484059,
+        -1.1324772060285149
+      ],
+      "sigma_3tracklet_maj_arcsec": 14.570788925111875,
+      "diff_uniform_wt_arcsec": [
+        -0.0675676287914933,
+        0.0169425844809723
+      ],
+      "r_helio_au": 4.9669452866929165,
+      "delta_au": 4.711549427572624,
+      "phase_deg": 11.49362466758332,
+      "pred_r_mag": 24.957438552342897,
+      "pred_band_mag": 24.957438552342897,
+      "offset_from_pointing_arcmin": [
+        -21.316483983951294,
+        25.71980951827542,
+        33.40510576385626
+      ]
+    },
+    {
+      "archive": "CFHT",
+      "frame_id": "1214593p",
+      "obs_code": "T14",
+      "filter": "r.MP9601",
+      "exptime_s": 180.068,
+      "utc_mid_iso": "2010-07-08T13:12:17.173",
+      "jd_mid_utc": 2455386.0501987603,
+      "ra_deg": 4.482444011648148,
+      "dec_deg": 1.0357087685017439,
+      "ra_hms": "00:17:55.787",
+      "dec_dms": "+01:02:08.55",
+      "vra_cosd_arcsec_hr": 5.4589479927634414,
+      "vdec_arcsec_hr": 2.0660259719349483,
+      "total_rate_arcsec_hr": 5.836829319451251,
+      "trail_arcsec": 0.2919517171930411,
+      "sigma_ra_infl_arcsec": 0.5065419450743609,
+      "sigma_dec_infl_arcsec": 0.1336316000876139,
+      "err_ellipse_raw_arcsec": [
+        0.4435242609820938,
+        0.08093215104259699,
+        79.20084033881157
+      ],
+      "err_ellipse_infl_arcsec": [
+        0.5153624624212465,
+        0.09404083681466288,
+        79.20084033881157
+      ],
+      "search_window_arcsec": [
+        1.8037686184743627,
+        1.5,
+        79.20084033881157
+      ],
+      "diff_3tracklet_arcsec": [
+        -4.5501530496184355,
+        -1.1326845039913103
+      ],
+      "sigma_3tracklet_maj_arcsec": 14.571678407704685,
+      "diff_uniform_wt_arcsec": [
+        -0.06756926599605396,
+        0.016939550407979453
+      ],
+      "r_helio_au": 4.966944516037602,
+      "delta_au": 4.71147413824397,
+      "phase_deg": 11.493382972787774,
+      "pred_r_mag": 24.957394260149915,
+      "pred_band_mag": 24.957394260149915,
+      "offset_from_pointing_arcmin": [
+        -21.304858030182782,
+        25.724206110104635,
+        33.40107416957407
+      ]
+    },
+    {
+      "archive": "CFHT",
+      "frame_id": "1214595p",
+      "obs_code": "T14",
+      "filter": "i.MP9702",
+      "exptime_s": 180.073,
+      "utc_mid_iso": "2010-07-08T13:21:04.328",
+      "jd_mid_utc": 2455386.056300089,
+      "ra_deg": 4.482665830844804,
+      "dec_deg": 1.0357927746875084,
+      "ra_hms": "00:17:55.840",
+      "dec_dms": "+01:02:08.85",
+      "vra_cosd_arcsec_hr": 5.446152098136683,
+      "vdec_arcsec_hr": 2.064525244009019,
+      "total_rate_arcsec_hr": 5.824331477447785,
+      "trail_arcsec": 0.2913346783717931,
+      "sigma_ra_infl_arcsec": 0.5065710078540661,
+      "sigma_dec_infl_arcsec": 0.1336515251901482,
+      "err_ellipse_raw_arcsec": [
+        0.4435532554263121,
+        0.0809323456495354,
+        79.19837630770394
+      ],
+      "err_ellipse_infl_arcsec": [
+        0.5153961531333077,
+        0.09404106294234021,
+        79.19837630770394
+      ],
+      "search_window_arcsec": [
+        1.8038865359665768,
+        1.5,
+        79.19837630770394
+      ],
+      "diff_3tracklet_arcsec": [
+        -4.550460584100265,
+        -1.132922253408264
+      ],
+      "sigma_3tracklet_maj_arcsec": 14.572710720152642,
+      "diff_uniform_wt_arcsec": [
+        -0.0675710159124324,
+        0.016936124404498543
+      ],
+      "r_helio_au": 4.966943631956814,
+      "delta_au": 4.711387812568587,
+      "phase_deg": 11.493105234760806,
+      "pred_r_mag": 24.95734345086054,
+      "pred_band_mag": 24.757343450860542,
+      "offset_from_pointing_arcmin": [
+        -21.291550488392982,
+        25.729246481250506,
+        33.39647057239326
+      ]
+    },
+    {
+      "archive": "CFHT",
+      "frame_id": "1214597p",
+      "obs_code": "T14",
+      "filter": "i.MP9702",
+      "exptime_s": 180.068,
+      "utc_mid_iso": "2010-07-08T13:28:42.081",
+      "jd_mid_utc": 2455386.0615981603,
+      "ra_deg": 4.482858033117342,
+      "dec_deg": 1.0358656715826504,
+      "ra_hms": "00:17:55.886",
+      "dec_dms": "+01:02:09.12",
+      "vra_cosd_arcsec_hr": 5.435501129279889,
+      "vdec_arcsec_hr": 2.0632161562348372,
+      "total_rate_arcsec_hr": 5.81390861931553,
+      "trail_arcsec": 0.2908052492396969,
+      "sigma_ra_infl_arcsec": 0.5065995484163935,
+      "sigma_dec_infl_arcsec": 0.1336695012176031,
+      "err_ellipse_raw_arcsec": [
+        0.4435814223468447,
+        0.08093227150915981,
+        79.19617328418558
+      ],
+      "err_ellipse_infl_arcsec": [
+        0.5154288822865953,
+        0.0940409767933516,
+        79.19617328418558
+      ],
+      "search_window_arcsec": [
+        1.8040010880030837,
+        1.5,
+        79.19617328418558
+      ],
+      "diff_3tracklet_arcsec": [
+        -4.550727663040609,
+        -1.13312874337419
+      ],
+      "sigma_3tracklet_maj_arcsec": 14.5735914833427,
+      "diff_uniform_wt_arcsec": [
+        -0.0675726437129598,
+        0.016933101721594568
+      ],
+      "r_helio_au": 4.9669428642842055,
+      "delta_au": 4.711312893292035,
+      "phase_deg": 11.492863675139738,
+      "pred_r_mag": 24.957299334366212,
+      "pred_band_mag": 24.757299334366213,
+      "offset_from_pointing_arcmin": [
+        -21.28001974690004,
+        25.733620294959028,
+        33.39249098096132
+      ]
+    },
+    {
+      "archive": "CFHT",
+      "frame_id": "1214599p",
+      "obs_code": "T14",
+      "filter": "r.MP9601",
+      "exptime_s": 180.061,
+      "utc_mid_iso": "2010-07-08T13:37:35.416",
+      "jd_mid_utc": 2455386.06777102,
+      "ra_deg": 4.483081506978405,
+      "dec_deg": 1.0359505463586833,
+      "ra_hms": "00:17:55.940",
+      "dec_dms": "+01:02:09.42",
+      "vra_cosd_arcsec_hr": 5.423642887361977,
+      "vdec_arcsec_hr": 2.0616838303926244,
+      "total_rate_arcsec_hr": 5.802279068274342,
+      "trail_arcsec": 0.29021226980904063,
+      "sigma_ra_infl_arcsec": 0.5066294715770543,
+      "sigma_dec_infl_arcsec": 0.13368976904328078,
+      "err_ellipse_raw_arcsec": [
+        0.4436112290437622,
+        0.08093242404377568,
+        79.19367057799616
+      ],
+      "err_ellipse_infl_arcsec": [
+        0.515463516812982,
+        0.09404115403419758,
+        79.19367057799616
+      ],
+      "search_window_arcsec": [
+        1.8041223088454368,
+        1.5,
+        79.19367057799616
+      ],
+      "diff_3tracklet_arcsec": [
+        -4.5510387504846985,
+        -1.1333693197242312
+      ],
+      "sigma_3tracklet_maj_arcsec": 14.574649326678273,
+      "diff_uniform_wt_arcsec": [
+        -0.06757453826458819,
+        0.016929579802837935
+      ],
+      "r_helio_au": 4.966941969876874,
+      "delta_au": 4.711225653376636,
+      "phase_deg": 11.492581797463163,
+      "pred_r_mag": 24.95724793911299,
+      "pred_band_mag": 24.95724793911299,
+      "offset_from_pointing_arcmin": [
+        -21.266612936875642,
+        25.738712781521002,
+        33.387874467484735
+      ]
+    },
+    {
+      "archive": "CFHT",
+      "frame_id": "1214601p",
+      "obs_code": "T14",
+      "filter": "r.MP9601",
+      "exptime_s": 180.062,
+      "utc_mid_iso": "2010-07-08T13:45:12.974",
+      "jd_mid_utc": 2455386.0730668255,
+      "ra_deg": 4.483272849197143,
+      "dec_deg": 1.0360233115915445,
+      "ra_hms": "00:17:55.985",
+      "dec_dms": "+01:02:09.68",
+      "vra_cosd_arcsec_hr": 5.413954545501275,
+      "vdec_arcsec_hr": 2.060364407957316,
+      "total_rate_arcsec_hr": 5.792754553261446,
+      "trail_arcsec": 0.2897374917692674,
+      "sigma_ra_infl_arcsec": 0.5066521415341648,
+      "sigma_dec_infl_arcsec": 0.13370654656848532,
+      "err_ellipse_raw_arcsec": [
+        0.44363408640488733,
+        0.08093276990355179,
+        79.19158117248477
+      ],
+      "err_ellipse_infl_arcsec": [
+        0.5154900764106188,
+        0.09404155591333149,
+        79.19158117248477
+      ],
+      "search_window_arcsec": [
+        1.8042152674371659,
+        1.5,
+        79.19158117248477
+      ],
+      "diff_3tracklet_arcsec": [
+        -4.5513055615418825,
+        -1.1335757072145292
+      ],
+      "sigma_3tracklet_maj_arcsec": 14.575533071287694,
+      "diff_uniform_wt_arcsec": [
+        -0.06757616207776915,
+        0.01692655817189248
+      ],
+      "r_helio_au": 4.96694120256542,
+      "delta_au": 4.711150852132961,
+      "phase_deg": 11.492339615065552,
+      "pred_r_mag": 24.957203851990723,
+      "pred_band_mag": 24.957203851990723,
+      "offset_from_pointing_arcmin": [
+        -21.252674194279983,
+        25.74307869549267,
+        33.38236452276176
+      ]
+    },
+    {
+      "archive": "CFHT",
+      "frame_id": "1214603p",
+      "obs_code": "T14",
+      "filter": "r.MP9601",
+      "exptime_s": 180.06,
+      "utc_mid_iso": "2010-07-08T13:52:49.424",
+      "jd_mid_utc": 2455386.078349814,
+      "ra_deg": 4.48346339539802,
+      "dec_deg": 1.036095854205621,
+      "ra_hms": "00:17:56.031",
+      "dec_dms": "+01:02:09.95",
+      "vra_cosd_arcsec_hr": 5.404743601218038,
+      "vdec_arcsec_hr": 2.0590436281358038,
+      "total_rate_arcsec_hr": 5.783676517361079,
+      "trail_arcsec": 0.2892802204766766,
+      "sigma_ra_infl_arcsec": 0.506677707484636,
+      "sigma_dec_infl_arcsec": 0.1337238875669741,
+      "err_ellipse_raw_arcsec": [
+        0.44365955865109563,
+        0.08093289987643978,
+        79.18944022519159
+      ],
+      "err_ellipse_infl_arcsec": [
+        0.5155196744296769,
+        0.0940417069380972,
+        79.18944022519159
+      ],
+      "search_window_arcsec": [
+        1.8043188605038694,
+        1.5,
+        79.18944022519159
+      ],
+      "diff_3tracklet_arcsec": [
+        -4.551571657607736,
+        -1.1337815883067037
+      ],
+      "sigma_3tracklet_maj_arcsec": 14.576414118617567,
+      "diff_uniform_wt_arcsec": [
+        -0.06757778057584095,
+        0.016923543737590308
+      ],
+      "r_helio_au": 4.966940437126208,
+      "delta_au": 4.711076272633908,
+      "phase_deg": 11.49209770841124,
+      "pred_r_mag": 24.957159877837448,
+      "pred_band_mag": 24.957159877837448,
+      "offset_from_pointing_arcmin": [
+        -21.243702402634916,
+        25.747431252337257,
+        33.38001060313717
+      ]
+    },
+    {
+      "archive": "CFHT",
+      "frame_id": "1214605p",
+      "obs_code": "T14",
+      "filter": "r.MP9601",
+      "exptime_s": 180.062,
+      "utc_mid_iso": "2010-07-08T14:00:34.603",
+      "jd_mid_utc": 2455386.0837338255,
+      "ra_deg": 4.483657259878864,
+      "dec_deg": 1.03616973605626,
+      "ra_hms": "00:17:56.078",
+      "dec_dms": "+01:02:10.21",
+      "vra_cosd_arcsec_hr": 5.395829499013259,
+      "vdec_arcsec_hr": 2.0576926162654274,
+      "total_rate_arcsec_hr": 5.774865789388957,
+      "trail_arcsec": 0.28884274549137623,
+      "sigma_ra_infl_arcsec": 0.5067066750885914,
+      "sigma_dec_infl_arcsec": 0.1337421600883119,
+      "err_ellipse_raw_arcsec": [
+        0.4436881544175827,
+        0.08093282059729129,
+        79.18720209688914
+      ],
+      "err_ellipse_infl_arcsec": [
+        0.5155529018896563,
+        0.0940416148180019,
+        79.18720209688914
+      ],
+      "search_window_arcsec": [
+        1.804435156613797,
+        1.5,
+        79.18720209688914
+      ],
+      "diff_3tracklet_arcsec": [
+        -4.551842771660597,
+        -1.1339913990674688
+      ],
+      "sigma_3tracklet_maj_arcsec": 14.57733691061516,
+      "diff_uniform_wt_arcsec": [
+        -0.06757942850797038,
+        0.016920471539894066
+      ],
+      "r_helio_au": 4.966939657065525,
+      "delta_au": 4.711000309508515,
+      "phase_deg": 11.491850872721109,
+      "pred_r_mag": 24.95711507015177,
+      "pred_band_mag": 24.95711507015177,
+      "offset_from_pointing_arcmin": [
+        -21.232071940410336,
+        25.751864163375608,
+        33.376030123004576
+      ]
+    },
+    {
+      "archive": "CFHT",
+      "frame_id": "1214607p",
+      "obs_code": "T14",
+      "filter": "r.MP9601",
+      "exptime_s": 180.072,
+      "utc_mid_iso": "2010-07-08T14:08:11.715",
+      "jd_mid_utc": 2455386.089024483,
+      "ra_deg": 4.483847459627553,
+      "dec_deg": 1.036242289576148,
+      "ra_hms": "00:17:56.123",
+      "dec_dms": "+01:02:10.47",
+      "vra_cosd_arcsec_hr": 5.387544901034518,
+      "vdec_arcsec_hr": 2.056361574164889,
+      "total_rate_arcsec_hr": 5.766650933112298,
+      "trail_arcsec": 0.28844787967427715,
+      "sigma_ra_infl_arcsec": 0.5067301335304947,
+      "sigma_dec_infl_arcsec": 0.13375908849513238,
+      "err_ellipse_raw_arcsec": [
+        0.44371172501614814,
+        0.08093309958600867,
+        79.18509961018178
+      ],
+      "err_ellipse_infl_arcsec": [
+        0.5155802902487294,
+        0.09404193899488471,
+        79.18509961018178
+      ],
+      "search_window_arcsec": [
+        1.804531015870553,
+        1.5,
+        79.18509961018178
+      ],
+      "diff_3tracklet_arcsec": [
+        -4.552109113297151,
+        -1.1341975630941192
+      ],
+      "sigma_3tracklet_maj_arcsec": 14.57817685109555,
+      "diff_uniform_wt_arcsec": [
+        -0.06758117293848961,
+        0.016917397664339973
+      ],
+      "r_helio_au": 4.966938890545685,
+      "delta_au": 4.710925705947175,
+      "phase_deg": 11.491608034525086,
+      "pred_r_mag": 24.957071047519754,
+      "pred_band_mag": 24.957071047519754,
+      "offset_from_pointing_arcmin": [
+        -21.218201737880715,
+        25.756217374568887,
+        33.370568146728466
+      ]
+    },
+    {
+      "archive": "CFHT",
+      "frame_id": "1214609p",
+      "obs_code": "T14",
+      "filter": "r.MP9601",
+      "exptime_s": 180.072,
+      "utc_mid_iso": "2010-07-08T14:15:48.253",
+      "jd_mid_utc": 2455386.0943084834,
+      "ra_deg": 4.484037136625298,
+      "dec_deg": 1.0363147048454417,
+      "ra_hms": "00:17:56.169",
+      "dec_dms": "+01:02:10.73",
+      "vra_cosd_arcsec_hr": 5.3797447141751125,
+      "vdec_arcsec_hr": 2.0550279950217742,
+      "total_rate_arcsec_hr": 5.7588881956518545,
+      "trail_arcsec": 0.2880595875465058,
+      "sigma_ra_infl_arcsec": 0.5067548693804259,
+      "sigma_dec_infl_arcsec": 0.133776275225343,
+      "err_ellipse_raw_arcsec": [
+        0.4437364504236962,
+        0.0809332880181052,
+        79.18297379081767
+      ],
+      "err_ellipse_infl_arcsec": [
+        0.515609020462698,
+        0.09404215794757301,
+        79.18297379081767
+      ],
+      "search_window_arcsec": [
+        1.804631571619443,
+        1.5,
+        79.18297379081767
+      ],
+      "diff_3tracklet_arcsec": [
+        -4.552375060127125,
+        -1.1344034631503241
+      ],
+      "sigma_3tracklet_maj_arcsec": 14.57911865114996,
+      "diff_uniform_wt_arcsec": [
+        -0.06758266110671811,
+        0.016914437134118998
+      ],
+      "r_helio_au": 4.966938125005538,
+      "delta_au": 4.710851238816262,
+      "phase_deg": 11.491365238285365,
+      "pred_r_mag": 24.9570270891952,
+      "pred_band_mag": 24.9570270891952,
+      "offset_from_pointing_arcmin": [
+        -21.20928209205195,
+        25.760562290726508,
+        33.368251623281616
+      ]
+    },
+    {
+      "archive": "CFHT",
+      "frame_id": "1214611p",
+      "obs_code": "T14",
+      "filter": "r.MP9601",
+      "exptime_s": 180.068,
+      "utc_mid_iso": "2010-07-08T14:23:34.673",
+      "jd_mid_utc": 2455386.0997068603,
+      "ra_deg": 4.484230644438484,
+      "dec_deg": 1.0363886390468318,
+      "ra_hms": "00:17:56.215",
+      "dec_dms": "+01:02:11.00",
+      "vra_cosd_arcsec_hr": 5.372273696260619,
+      "vdec_arcsec_hr": 2.0536626217593223,
+      "total_rate_arcsec_hr": 5.751421983435497,
+      "trail_arcsec": 0.2876797371425731,
+      "sigma_ra_infl_arcsec": 0.5067839397958028,
+      "sigma_dec_infl_arcsec": 0.1337946092679571,
+      "err_ellipse_raw_arcsec": [
+        0.44376514846557674,
+        0.08093320213767448,
+        79.18072938577698
+      ],
+      "err_ellipse_infl_arcsec": [
+        0.5156423667637492,
+        0.09404205815697722,
+        79.18072938577698
+      ],
+      "search_window_arcsec": [
+        1.8047482836731221,
+        1.5,
+        79.18072938577698
+      ],
+      "diff_3tracklet_arcsec": [
+        -4.552646562994814,
+        -1.134613754449898
+      ],
+      "sigma_3tracklet_maj_arcsec": 14.579974941844345,
+      "diff_uniform_wt_arcsec": [
+        -0.0675843092417725,
+        0.016911356379267772
+      ],
+      "r_helio_au": 4.966937342910244,
+      "delta_au": 4.7107752042435145,
+      "phase_deg": 11.491116930964614,
+      "pred_r_mag": 24.956982189437355,
+      "pred_band_mag": 24.956982189437355,
+      "offset_from_pointing_arcmin": [
+        -21.19767302753809,
+        25.764998342809907,
+        33.36429950392205
+      ]
+    },
+    {
+      "archive": "CFHT",
+      "frame_id": "1214791p",
+      "obs_code": "T14",
+      "filter": "r.MP9601",
+      "exptime_s": 180.092,
+      "utc_mid_iso": "2010-07-10T12:40:21.446",
+      "jd_mid_utc": 2455388.028025999,
+      "ra_deg": 4.553560680395793,
+      "dec_deg": 1.0602620680035437,
+      "ra_hms": "00:18:12.855",
+      "dec_dms": "+01:03:36.94",
+      "vra_cosd_arcsec_hr": 4.597033001661967,
+      "vdec_arcsec_hr": 1.6687880956380852,
+      "total_rate_arcsec_hr": 4.890558876704443,
+      "trail_arcsec": 0.24465292478429349,
+      "sigma_ra_infl_arcsec": 0.5160688007036633,
+      "sigma_dec_infl_arcsec": 0.14024266236902694,
+      "err_ellipse_raw_arcsec": [
+        0.4530638398140374,
+        0.08095365347672792,
+        78.4153497850284
+      ],
+      "err_ellipse_infl_arcsec": [
+        0.5264471792446416,
+        0.09406582202601801,
+        78.4153497850284
+      ],
+      "search_window_arcsec": [
+        1.8425651273562456,
+        1.5,
+        78.4153497850284
+      ],
+      "diff_3tracklet_arcsec": [
+        -4.649571628328318,
+        -1.2099020096696833
+      ],
+      "sigma_3tracklet_maj_arcsec": 14.904981540179248,
+      "diff_uniform_wt_arcsec": [
+        -0.06815747401642382,
+        0.015811700176371346
+      ],
+      "r_helio_au": 4.966658986002523,
+      "delta_au": 4.68386432272875,
+      "phase_deg": 11.402025958894932,
+      "pred_r_mag": 24.94100344552904,
+      "pred_band_mag": 24.94100344552904,
+      "offset_from_pointing_arcmin": [
+        17.943088193155706,
+        24.192364080212624,
+        30.120174197652403
+      ]
+    },
+    {
+      "archive": "CFHT",
+      "frame_id": "1214793p",
+      "obs_code": "T14",
+      "filter": "r.MP9601",
+      "exptime_s": 180.071,
+      "utc_mid_iso": "2010-07-10T12:48:00.056",
+      "jd_mid_utc": 2455388.0333339777,
+      "ra_deg": 4.553723157595775,
+      "dec_deg": 1.060321097554231,
+      "ra_hms": "00:18:12.894",
+      "dec_dms": "+01:03:37.16",
+      "vra_cosd_arcsec_hr": 4.584481256421702,
+      "vdec_arcsec_hr": 1.6674843556900854,
+      "total_rate_arcsec_hr": 4.8783165607567005,
+      "trail_arcsec": 0.24401203928111662,
+      "sigma_ra_infl_arcsec": 0.5160940183960359,
+      "sigma_dec_infl_arcsec": 0.14026075222295373,
+      "err_ellipse_raw_arcsec": [
+        0.45308925986727594,
+        0.08095366457034416,
+        78.41327804024895
+      ],
+      "err_ellipse_infl_arcsec": [
+        0.5264767166169666,
+        0.09406583491648175,
+        78.41327804024895
+      ],
+      "search_window_arcsec": [
+        1.8426685081593832,
+        1.5,
+        78.41327804024895
+      ],
+      "diff_3tracklet_arcsec": [
+        -4.649836686443714,
+        -1.2101100814526866
+      ],
+      "sigma_3tracklet_maj_arcsec": 14.905873725179166,
+      "diff_uniform_wt_arcsec": [
+        -0.068158969784289,
+        0.015808679106577017
+      ],
+      "r_helio_au": 4.966658222566693,
+      "delta_au": 4.683789593007661,
+      "phase_deg": 11.401752218791032,
+      "pred_r_mag": 24.94095795340297,
+      "pred_band_mag": 24.94095795340297,
+      "offset_from_pointing_arcmin": [
+        17.965312676746983,
+        24.199265853253856,
+        30.138960290788795
+      ]
+    },
+    {
+      "archive": "CFHT",
+      "frame_id": "1214795p",
+      "obs_code": "T14",
+      "filter": "r.MP9601",
+      "exptime_s": 180.064,
+      "utc_mid_iso": "2010-07-10T12:55:38.629",
+      "jd_mid_utc": 2455388.038641537,
+      "ra_deg": 4.5538851847485144,
+      "dec_deg": 1.060380076182945,
+      "ra_hms": "00:18:12.932",
+      "dec_dms": "+01:03:37.37",
+      "vra_cosd_arcsec_hr": 4.572327159401172,
+      "vdec_arcsec_hr": 1.6661736095144875,
+      "total_rate_arcsec_hr": 4.86644738486302,
+      "trail_arcsec": 0.24340888386332632,
+      "sigma_ra_infl_arcsec": 0.5161206531718494,
+      "sigma_dec_infl_arcsec": 0.14027916955080613,
+      "err_ellipse_raw_arcsec": [
+        0.4531159667963081,
+        0.08095358527963772,
+        78.41118115390545
+      ],
+      "err_ellipse_infl_arcsec": [
+        0.5265077493020317,
+        0.09406574278295642,
+        78.41118115390545
+      ],
+      "search_window_arcsec": [
+        1.842777122557111,
+        1.5,
+        78.41118115390545
+      ],
+      "diff_3tracklet_arcsec": [
+        -4.650101514239535,
+        -1.21031807286478
+      ],
+      "sigma_3tracklet_maj_arcsec": 14.906753858036664,
+      "diff_uniform_wt_arcsec": [
+        -0.06816046381403526,
+        0.015805658188661198
+      ],
+      "r_helio_au": 4.966657459206418,
+      "delta_au": 4.683714905084295,
+      "phase_deg": 11.401478090477905,
+      "pred_r_mag": 24.940912465135288,
+      "pred_band_mag": 24.940912465135288,
+      "offset_from_pointing_arcmin": [
+        17.975032298783173,
+        24.1978245709767,
+        30.14359799542951
+      ]
+    },
+    {
+      "archive": "CFHT",
+      "frame_id": "1214797p",
+      "obs_code": "T14",
+      "filter": "r.MP9601",
+      "exptime_s": 180.07,
+      "utc_mid_iso": "2010-07-10T13:03:18.954",
+      "jd_mid_utc": 2455388.043969372,
+      "ra_deg": 4.554047405579742,
+      "dec_deg": 1.0604392333841923,
+      "ra_hms": "00:18:12.971",
+      "dec_dms": "+01:03:37.58",
+      "vra_cosd_arcsec_hr": 4.5605391382186005,
+      "vdec_arcsec_hr": 1.6648521013475914,
+      "total_rate_arcsec_hr": 4.854920159033014,
+      "trail_arcsec": 0.24284040917696523,
+      "sigma_ra_infl_arcsec": 0.5161434184985084,
+      "sigma_dec_infl_arcsec": 0.14029674701855147,
+      "err_ellipse_raw_arcsec": [
+        0.4531391728249555,
+        0.08095375283142822,
+        78.4091469073566
+      ],
+      "err_ellipse_infl_arcsec": [
+        0.526534714041323,
+        0.09406593747332835,
+        78.4091469073566
+      ],
+      "search_window_arcsec": [
+        1.8428714991446307,
+        1.5,
+        78.4091469073566
+      ],
+      "diff_3tracklet_arcsec": [
+        -4.650367539078623,
+        -1.2105269653800654
+      ],
+      "sigma_3tracklet_maj_arcsec": 14.907674669281088,
+      "diff_uniform_wt_arcsec": [
+        -0.06816208898912743,
+        0.015802570727174725
+      ],
+      "r_helio_au": 4.966656692945404,
+      "delta_au": 4.683639968898762,
+      "phase_deg": 11.401202516505137,
+      "pred_r_mag": 24.940866804333293,
+      "pred_band_mag": 24.940866804333293,
+      "offset_from_pointing_arcmin": [
+        17.98728310650714,
+        24.20803400305154,
+        30.159099188247264
+      ]
+    },
+    {
+      "archive": "CFHT",
+      "frame_id": "1215115p",
+      "obs_code": "T14",
+      "filter": "r.MP9601",
+      "exptime_s": 180.098,
+      "utc_mid_iso": "2010-07-12T12:22:51.802",
+      "jd_mid_utc": 2455390.015877334,
+      "ra_deg": 4.613109437001473,
+      "dec_deg": 1.0796247820383853,
+      "ra_hms": "00:18:27.146",
+      "dec_dms": "+01:04:46.65",
+      "vra_cosd_arcsec_hr": 3.703556434837355,
+      "vdec_arcsec_hr": 1.2653657167192023,
+      "total_rate_arcsec_hr": 3.913755314665632,
+      "trail_arcsec": 0.19579430685018082,
+      "sigma_ra_infl_arcsec": 0.5254646357860915,
+      "sigma_dec_infl_arcsec": 0.14712609281739586,
+      "err_ellipse_raw_arcsec": [
+        0.46258423326776116,
+        0.08092720052018912,
+        77.65428400481764
+      ],
+      "err_ellipse_infl_arcsec": [
+        0.5375096032091522,
+        0.0940350844497015,
+        77.65428400481764
+      ],
+      "search_window_arcsec": [
+        1.8812836112320328,
+        1.5,
+        77.65428400481764
+      ],
+      "diff_3tracklet_arcsec": [
+        -4.748385011466318,
+        -1.2879302327676534
+      ],
+      "sigma_3tracklet_maj_arcsec": 15.238091071860918,
+      "diff_uniform_wt_arcsec": [
+        -0.06869499028331304,
+        0.014681056715115659
+      ],
+      "r_helio_au": 4.966374146486385,
+      "delta_au": 4.65631328272071,
+      "phase_deg": 11.297706175426644,
+      "pred_r_mag": 24.92405537059304,
+      "pred_band_mag": 24.92405537059304,
+      "offset_from_pointing_arcmin": [
+        11.51204219107164,
+        -12.647533077696878,
+        17.102257405396813
+      ]
+    },
+    {
+      "archive": "CFHT",
+      "frame_id": "1215123p",
+      "obs_code": "T14",
+      "filter": "r.MP9601",
+      "exptime_s": 180.07,
+      "utc_mid_iso": "2010-07-12T12:55:15.261",
+      "jd_mid_utc": 2455390.0383710717,
+      "ra_deg": 4.613660851519328,
+      "dec_deg": 1.0798141162014026,
+      "ra_hms": "00:18:27.279",
+      "dec_dms": "+01:04:47.33",
+      "vra_cosd_arcsec_hr": 3.6505919518239565,
+      "vdec_arcsec_hr": 1.2597725902052659,
+      "total_rate_arcsec_hr": 3.861845229647911,
+      "trail_arcsec": 0.1931673529174165,
+      "sigma_ra_infl_arcsec": 0.5255688872188963,
+      "sigma_dec_infl_arcsec": 0.1472051749486923,
+      "err_ellipse_raw_arcsec": [
+        0.4626906527639489,
+        0.0809267419974319,
+        77.64582129182158
+      ],
+      "err_ellipse_infl_arcsec": [
+        0.5376332596095562,
+        0.09403455165941693,
+        77.64582129182158
+      ],
+      "search_window_arcsec": [
+        1.8817164086334468,
+        1.5,
+        77.64582129182158
+      ],
+      "diff_3tracklet_arcsec": [
+        -4.749495146562843,
+        -1.2888166934581058
+      ],
+      "sigma_3tracklet_maj_arcsec": 15.241870076262206,
+      "diff_uniform_wt_arcsec": [
+        -0.06870070375569927,
+        0.014668291172093006
+      ],
+      "r_helio_au": 4.966370935628108,
+      "delta_au": 4.655999131742538,
+      "phase_deg": 11.296402482407935,
+      "pred_r_mag": 24.923857222612565,
+      "pred_band_mag": 24.923857222612565,
+      "offset_from_pointing_arcmin": [
+        11.562577369092995,
+        -12.629513027915845,
+        17.123019439881435
+      ]
+    },
+    {
+      "archive": "CFHT",
+      "frame_id": "1215128p",
+      "obs_code": "T14",
+      "filter": "r.MP9601",
+      "exptime_s": 180.059,
+      "utc_mid_iso": "2010-07-12T13:15:13.036",
+      "jd_mid_utc": 2455390.052234208,
+      "ra_deg": 4.613996941507447,
+      "dec_deg": 1.0799303839126293,
+      "ra_hms": "00:18:27.359",
+      "dec_dms": "+01:04:47.75",
+      "vra_cosd_arcsec_hr": 3.6216634351756762,
+      "vdec_arcsec_hr": 1.256269032209545,
+      "total_rate_arcsec_hr": 3.8333611777364767,
+      "trail_arcsec": 0.19173088341723674,
+      "sigma_ra_infl_arcsec": 0.5256351573914128,
+      "sigma_dec_infl_arcsec": 0.14725438598024082,
+      "err_ellipse_raw_arcsec": [
+        0.46275807948934666,
+        0.0809262985747541,
+        77.64057677726154
+      ],
+      "err_ellipse_infl_arcsec": [
+        0.537711607529368,
+        0.09403403641499124,
+        77.64057677726154
+      ],
+      "search_window_arcsec": [
+        1.881990626352788,
+        1.5,
+        77.64057677726154
+      ],
+      "diff_3tracklet_arcsec": [
+        -4.750178519341419,
+        -1.28936290727788
+      ],
+      "sigma_3tracklet_maj_arcsec": 15.244136652663437,
+      "diff_uniform_wt_arcsec": [
+        -0.06870421083556381,
+        0.014660422936429995
+      ],
+      "r_helio_au": 4.966368956877896,
+      "delta_au": 4.655805851891427,
+      "phase_deg": 11.295595482528645,
+      "pred_r_mag": 24.923735116477935,
+      "pred_band_mag": 24.923735116477935,
+      "offset_from_pointing_arcmin": [
+        11.587777849001949,
+        -12.62253696524224,
+        17.13490691298692
+      ]
+    },
+    {
+      "archive": "CFHT",
+      "frame_id": "1215131p",
+      "obs_code": "T14",
+      "filter": "r.MP9601",
+      "exptime_s": 180.067,
+      "utc_mid_iso": "2010-07-12T13:26:37.699",
+      "jd_mid_utc": 2455390.0601585545,
+      "ra_deg": 4.614187898170219,
+      "dec_deg": 1.0799966980159017,
+      "ra_hms": "00:18:27.405",
+      "dec_dms": "+01:04:47.99",
+      "vra_cosd_arcsec_hr": 3.606485875747599,
+      "vdec_arcsec_hr": 1.254249801882601,
+      "total_rate_arcsec_hr": 3.818361289544177,
+      "trail_arcsec": 0.1909891284234309,
+      "sigma_ra_infl_arcsec": 0.5256710845967851,
+      "sigma_dec_infl_arcsec": 0.14728208355572203,
+      "err_ellipse_raw_arcsec": [
+        0.46279485300209205,
+        0.08092617974748009,
+        77.63760676970132
+      ],
+      "err_ellipse_infl_arcsec": [
+        0.5377543372958037,
+        0.09403389834110909,
+        77.63760676970132
+      ],
+      "search_window_arcsec": [
+        1.8821401805353128,
+        1.5,
+        77.63760676970132
+      ],
+      "diff_3tracklet_arcsec": [
+        -4.750568988932875,
+        -1.2896751376098692
+      ],
+      "sigma_3tracklet_maj_arcsec": 15.24547578517264,
+      "diff_uniform_wt_arcsec": [
+        -0.06870621073331336,
+        0.014655925106321632
+      ],
+      "r_helio_au": 4.966367825845829,
+      "delta_au": 4.6556954926674265,
+      "phase_deg": 11.295133107902856,
+      "pred_r_mag": 24.923665332195966,
+      "pred_band_mag": 24.923665332195966,
+      "offset_from_pointing_arcmin": [
+        11.596713408245993,
+        -12.618558119045895,
+        17.138021206566744
+      ]
+    },
+    {
+      "archive": "CFHT",
+      "frame_id": "1215138p",
+      "obs_code": "T14",
+      "filter": "r.MP9601",
+      "exptime_s": 180.052,
+      "utc_mid_iso": "2010-07-12T13:53:17.871",
+      "jd_mid_utc": 2455390.0786790675,
+      "ra_deg": 4.6146312684959545,
+      "dec_deg": 1.08015126690532,
+      "ra_hms": "00:18:27.512",
+      "dec_dms": "+01:04:48.54",
+      "vra_cosd_arcsec_hr": 3.5750503450830715,
+      "vdec_arcsec_hr": 1.2494882783951056,
+      "total_rate_arcsec_hr": 3.787110498483686,
+      "trail_arcsec": 0.18941022763138463,
+      "sigma_ra_infl_arcsec": 0.525755454480351,
+      "sigma_dec_infl_arcsec": 0.14734687951017197,
+      "err_ellipse_raw_arcsec": [
+        0.46288116587879397,
+        0.08092582902626154,
+        77.6306630787774
+      ],
+      "err_ellipse_infl_arcsec": [
+        0.5378546303814115,
+        0.0940334908131186,
+        77.6306630787774
+      ],
+      "search_window_arcsec": [
+        1.8824912063349402,
+        1.5,
+        77.6306630787774
+      ],
+      "diff_3tracklet_arcsec": [
+        -4.751481076985026,
+        -1.2904048524648104
+      ],
+      "sigma_3tracklet_maj_arcsec": 15.248586694730882,
+      "diff_uniform_wt_arcsec": [
+        -0.06871087201530802,
+        0.014645412169400629
+      ],
+      "r_helio_au": 4.966365182569057,
+      "delta_au": 4.655437927086179,
+      "phase_deg": 11.294049724608278,
+      "pred_r_mag": 24.923502292506285,
+      "pred_band_mag": 24.923502292506285,
+      "offset_from_pointing_arcmin": [
+        11.623310310827694,
+        -12.6092839856808,
+        17.149209463218405
+      ]
+    },
+    {
+      "archive": "CFHT",
+      "frame_id": "1215140p",
+      "obs_code": "T14",
+      "filter": "r.MP9601",
+      "exptime_s": 180.049,
+      "utc_mid_iso": "2010-07-12T14:00:53.993",
+      "jd_mid_utc": 2455390.08395825,
+      "ra_deg": 4.614756972356858,
+      "dec_deg": 1.080195218034411,
+      "ra_hms": "00:18:27.542",
+      "dec_dms": "+01:04:48.70",
+      "vra_cosd_arcsec_hr": 3.5671598536618707,
+      "vdec_arcsec_hr": 1.2481221948208443,
+      "total_rate_arcsec_hr": 3.77921135090132,
+      "trail_arcsec": 0.1890120068106755,
+      "sigma_ra_infl_arcsec": 0.5257818551647744,
+      "sigma_dec_infl_arcsec": 0.1473659536451994,
+      "err_ellipse_raw_arcsec": [
+        0.4629079121068322,
+        0.08092560234121987,
+        77.62864497852087
+      ],
+      "err_ellipse_infl_arcsec": [
+        0.5378857087307936,
+        0.09403322741160589,
+        77.62864497852087
+      ],
+      "search_window_arcsec": [
+        1.8825999805577776,
+        1.5,
+        77.62864497852087
+      ],
+      "diff_3tracklet_arcsec": [
+        -4.751740739806742,
+        -1.2906127626298947
+      ],
+      "sigma_3tracklet_maj_arcsec": 15.24943680645137,
+      "diff_uniform_wt_arcsec": [
+        -0.0687121975452383,
+        0.014642415308241397
+      ],
+      "r_helio_au": 4.9663644291499445,
+      "delta_au": 4.655364605027054,
+      "phase_deg": 11.293740279526343,
+      "pred_r_mag": 24.92345583768076,
+      "pred_band_mag": 24.92345583768076,
+      "offset_from_pointing_arcmin": [
+        11.628331481860746,
+        -12.606646917935338,
+        17.150674609633356
+      ]
+    },
+    {
+      "archive": "CFHT",
+      "frame_id": "1215142p",
+      "obs_code": "T14",
+      "filter": "r.MP9601",
+      "exptime_s": 180.06,
+      "utc_mid_iso": "2010-07-12T14:08:35.573",
+      "jd_mid_utc": 2455390.089300614,
+      "ra_deg": 4.614883906649688,
+      "dec_deg": 1.0802396461638095,
+      "ra_hms": "00:18:27.572",
+      "dec_dms": "+01:04:48.86",
+      "vra_cosd_arcsec_hr": 3.559668556848311,
+      "vdec_arcsec_hr": 1.24673565887079,
+      "total_rate_arcsec_hr": 3.771682653367661,
+      "trail_arcsec": 0.18864699404593918,
+      "sigma_ra_infl_arcsec": 0.5258069283798109,
+      "sigma_dec_infl_arcsec": 0.1473848542598562,
+      "err_ellipse_raw_arcsec": [
+        0.46293348491292813,
+        0.08092546687016773,
+        77.62662872879275
+      ],
+      "err_ellipse_infl_arcsec": [
+        0.5379154235975552,
+        0.0940330699981312,
+        77.62662872879275
+      ],
+      "search_window_arcsec": [
+        1.8827039825914431,
+        1.5,
+        77.62662872879275
+      ],
+      "diff_3tracklet_arcsec": [
+        -4.752003696851889,
+        -1.2908232621109406
+      ],
+      "sigma_3tracklet_maj_arcsec": 15.25037781209678,
+      "diff_uniform_wt_arcsec": [
+        -0.0687135374885988,
+        0.014639382496639541
+      ],
+      "r_helio_au": 4.9663636667293005,
+      "delta_au": 4.655290449724473,
+      "phase_deg": 11.293426875440808,
+      "pred_r_mag": 24.9234088370255,
+      "pred_band_mag": 24.9234088370255,
+      "offset_from_pointing_arcmin": [
+        11.63846556796686,
+        -12.603981230171426,
+        17.15558869952482
+      ]
+    },
+    {
+      "archive": "CFHT",
+      "frame_id": "1215144p",
+      "obs_code": "T14",
+      "filter": "r.MP9601",
+      "exptime_s": 180.071,
+      "utc_mid_iso": "2010-07-12T14:16:12.851",
+      "jd_mid_utc": 2455390.0945931775,
+      "ra_deg": 4.615009403358613,
+      "dec_deg": 1.0802836114071162,
+      "ra_hms": "00:18:27.602",
+      "dec_dms": "+01:04:49.02",
+      "vra_cosd_arcsec_hr": 3.552744869095298,
+      "vdec_arcsec_hr": 1.245359396990331,
+      "total_rate_arcsec_hr": 3.7646933650106336,
+      "trail_arcsec": 0.18830891636967495,
+      "sigma_ra_infl_arcsec": 0.5258294862428258,
+      "sigma_dec_infl_arcsec": 0.14740296957070834,
+      "err_ellipse_raw_arcsec": [
+        0.4629567390939201,
+        0.08092543218486145,
+        77.62467117699653
+      ],
+      "err_ellipse_infl_arcsec": [
+        0.5379424442884889,
+        0.09403302969480076,
+        77.62467117699653
+      ],
+      "search_window_arcsec": [
+        1.8827985550097113,
+        1.5,
+        77.62467117699653
+      ],
+      "diff_3tracklet_arcsec": [
+        -4.752264008417188,
+        -1.2910317352025302
+      ],
+      "sigma_3tracklet_maj_arcsec": 15.251198147231309,
+      "diff_uniform_wt_arcsec": [
+        -0.06871499089301121,
+        0.014636322856897976
+      ],
+      "r_helio_au": 4.96636291143103,
+      "delta_au": 4.655217030077764,
+      "phase_deg": 11.293116155809958,
+      "pred_r_mag": 24.923362285418634,
+      "pred_band_mag": 24.923362285418634,
+      "offset_from_pointing_arcmin": [
+        11.645993863749364,
+        -12.601343315573029,
+        17.158759466564735
+      ]
+    },
+    {
+      "archive": "CFHT",
+      "frame_id": "1215146p",
+      "obs_code": "T14",
+      "filter": "r.MP9601",
+      "exptime_s": 180.062,
+      "utc_mid_iso": "2010-07-12T14:23:49.202",
+      "jd_mid_utc": 2455390.0998750255,
+      "ra_deg": 4.615134411092821,
+      "dec_deg": 1.0803274391530937,
+      "ra_hms": "00:18:27.632",
+      "dec_dms": "+01:04:49.18",
+      "vra_cosd_arcsec_hr": 3.5463316759240997,
+      "vdec_arcsec_hr": 1.2439825494663381,
+      "total_rate_arcsec_hr": 3.75818585743699,
+      "trail_arcsec": 0.18797401718383872,
+      "sigma_ra_infl_arcsec": 0.5258540286718928,
+      "sigma_dec_infl_arcsec": 0.1474215834939889,
+      "err_ellipse_raw_arcsec": [
+        0.4629817976036069,
+        0.08092529962491127,
+        77.62268293123422
+      ],
+      "err_ellipse_infl_arcsec": [
+        0.5379715615575832,
+        0.09403287566394306,
+        77.62268293123422
+      ],
+      "search_window_arcsec": [
+        1.882900465451541,
+        1.5,
+        77.62268293123422
+      ],
+      "diff_3tracklet_arcsec": [
+        -4.752523726642819,
+        -1.291239776409192
+      ],
+      "sigma_3tracklet_maj_arcsec": 15.25211056986185,
+      "diff_uniform_wt_arcsec": [
+        -0.06871618558383587,
+        0.014633379219564091
+      ],
+      "r_helio_au": 4.96636215767717,
+      "delta_au": 4.655143803568413,
+      "phase_deg": 11.292805846611897,
+      "pred_r_mag": 24.923315839737384,
+      "pred_band_mag": 24.923315839737384,
+      "offset_from_pointing_arcmin": [
+        11.653492826565518,
+        -12.598713650814375,
+        17.161919493868698
+      ]
+    },
+    {
+      "archive": "CFHT",
+      "frame_id": "1215148p",
+      "obs_code": "T14",
+      "filter": "r.MP9601",
+      "exptime_s": 180.06,
+      "utc_mid_iso": "2010-07-12T14:31:26.231",
+      "jd_mid_utc": 2455390.1051647137,
+      "ra_deg": 4.615259386901613,
+      "dec_deg": 1.080371283335279,
+      "ra_hms": "00:18:27.662",
+      "dec_dms": "+01:04:49.34",
+      "vra_cosd_arcsec_hr": 3.5404130265218834,
+      "vdec_arcsec_hr": 1.2426017057469707,
+      "total_rate_arcsec_hr": 3.7521438401920473,
+      "trail_arcsec": 0.18766972774027224,
+      "sigma_ra_infl_arcsec": 0.5258786086293766,
+      "sigma_dec_infl_arcsec": 0.14744022679962024,
+      "err_ellipse_raw_arcsec": [
+        0.4630068951782026,
+        0.08092516475320631,
+        77.62069176423266
+      ],
+      "err_ellipse_infl_arcsec": [
+        0.5380007242189803,
+        0.09403271894689258,
+        77.62069176423266
+      ],
+      "search_window_arcsec": [
+        1.883002534766431,
+        1.5,
+        77.62069176423266
+      ],
+      "diff_3tracklet_arcsec": [
+        -4.752783765235952,
+        -1.2914481164863822
+      ],
+      "sigma_3tracklet_maj_arcsec": 15.252991526035109,
+      "diff_uniform_wt_arcsec": [
+        -0.0687175083537701,
+        0.014630376033064607
+      ],
+      "r_helio_au": 4.966361402819626,
+      "delta_au": 4.655070513283347,
+      "phase_deg": 11.292494874475064,
+      "pred_r_mag": 24.923269337619264,
+      "pred_band_mag": 24.923269337619264,
+      "offset_from_pointing_arcmin": [
+        11.660989873912204,
+        -12.596082999883258,
+        17.16508059344409
+      ]
+    },
+    {
+      "archive": "CFHT",
+      "frame_id": "1215150p",
+      "obs_code": "T14",
+      "filter": "r.MP9601",
+      "exptime_s": 180.051,
+      "utc_mid_iso": "2010-07-12T14:39:03.551",
+      "jd_mid_utc": 2455390.1104577617,
+      "ra_deg": 4.615384242056491,
+      "dec_deg": 1.08041510657563,
+      "ra_hms": "00:18:27.692",
+      "dec_dms": "+01:04:49.49",
+      "vra_cosd_arcsec_hr": 3.5349969074689778,
+      "vdec_arcsec_hr": 1.2412172725868587,
+      "total_rate_arcsec_hr": 3.746574896299712,
+      "trail_arcsec": 0.1873818212926832,
+      "sigma_ra_infl_arcsec": 0.5259031981726437,
+      "sigma_dec_infl_arcsec": 0.1474588819407463,
+      "err_ellipse_raw_arcsec": [
+        0.4630320039584641,
+        0.08092502880336243,
+        77.6186995452023
+      ],
+      "err_ellipse_infl_arcsec": [
+        0.5380298999010394,
+        0.09403256097707569,
+        77.6186995452023
+      ],
+      "search_window_arcsec": [
+        1.883104649653638,
+        1.5,
+        77.6186995452023
+      ],
+      "diff_3tracklet_arcsec": [
+        -4.75304377438917,
+        -1.291656522330964
+      ],
+      "sigma_3tracklet_maj_arcsec": 15.253843836045508,
+      "diff_uniform_wt_arcsec": [
+        -0.06871883061259973,
+        0.014627370844966237
+      ],
+      "r_helio_au": 4.966360647497845,
+      "delta_au": 4.654997221778624,
+      "phase_deg": 11.29218351894366,
+      "pred_r_mag": 24.92322281929621,
+      "pred_band_mag": 24.92322281929621,
+      "offset_from_pointing_arcmin": [
+        11.66596013118437,
+        -12.593453605462198,
+        17.166528463708442
+      ]
+    },
+    {
+      "archive": "CFHT",
+      "frame_id": "1332276p",
+      "obs_code": "T14",
+      "filter": "r.MP9601",
+      "exptime_s": 240.145,
+      "utc_mid_iso": "2011-08-31T14:50:09.476",
+      "jd_mid_utc": 2455805.118165228,
+      "ra_deg": 40.018771786937606,
+      "dec_deg": 13.687143578983383,
+      "ra_hms": "02:40:04.505",
+      "dec_dms": "+13:41:13.72",
+      "vra_cosd_arcsec_hr": 1.582196424561944,
+      "vdec_arcsec_hr": 0.37881396944072776,
+      "total_rate_arcsec_hr": 1.6269128892906466,
+      "trail_arcsec": 0.10852638772186175,
+      "sigma_ra_infl_arcsec": 0.36727016767969517,
+      "sigma_dec_infl_arcsec": 0.20197537695128215,
+      "err_ellipse_raw_arcsec": [
+        0.32728859574423286,
+        0.1516557873299989,
+        72.97099217834155
+      ],
+      "err_ellipse_infl_arcsec": [
+        0.38029995529816,
+        0.1762196724611115,
+        72.97099217834155
+      ],
+      "search_window_arcsec": [
+        1.5,
+        1.5,
+        72.97099217834155
+      ],
+      "diff_3tracklet_arcsec": [
+        2.1874632928411772,
+        1.9637681424029552
+      ],
+      "sigma_3tracklet_maj_arcsec": 6.446309773507482,
+      "diff_uniform_wt_arcsec": [
+        -0.12019072344246916,
+        -0.010406469586854428
+      ],
+      "r_helio_au": 4.956581260630914,
+      "delta_au": 4.280470523226277,
+      "phase_deg": 10.407047874315241,
+      "pred_r_mag": 24.702188327154772,
+      "pred_band_mag": 24.702188327154772,
+      "offset_from_pointing_arcmin": [
+        -2.0706911122804477,
+        24.365254739003,
+        24.45308569851636
+      ]
+    },
+    {
+      "archive": "CFHT",
+      "frame_id": "1332437p",
+      "obs_code": "T14",
+      "filter": "r.MP9601",
+      "exptime_s": 240.122,
+      "utc_mid_iso": "2011-09-01T13:09:07.251",
+      "jd_mid_utc": 2455806.048000595,
+      "ra_deg": 40.0308393861326,
+      "dec_deg": 13.689140155848012,
+      "ra_hms": "02:40:07.401",
+      "dec_dms": "+13:41:20.90",
+      "vra_cosd_arcsec_hr": 1.1387292605322086,
+      "vdec_arcsec_hr": 0.2905153204082467,
+      "total_rate_arcsec_hr": 1.1752035909510048,
+      "trail_arcsec": 0.07838673240731588,
+      "sigma_ra_infl_arcsec": 0.3667550341650943,
+      "sigma_dec_infl_arcsec": 0.20295719691406178,
+      "err_ellipse_raw_arcsec": [
+        0.3266079443704227,
+        0.1531631772075885,
+        73.07880126562311
+      ],
+      "err_ellipse_infl_arcsec": [
+        0.37950905793601686,
+        0.17797121623782233,
+        73.07880126562311
+      ],
+      "search_window_arcsec": [
+        1.5,
+        1.5,
+        73.07880126562311
+      ],
+      "diff_3tracklet_arcsec": [
+        2.174310831158788,
+        1.974375762951297
+      ],
+      "sigma_3tracklet_maj_arcsec": 6.4575090653923635,
+      "diff_uniform_wt_arcsec": [
+        -0.12011472120341246,
+        -0.009898592953305752
+      ],
+      "r_helio_au": 4.9566722002485255,
+      "delta_au": 4.268513938914718,
+      "phase_deg": 10.316927116443964,
+      "pred_r_mag": 24.69257077614132,
+      "pred_band_mag": 24.69257077614132,
+      "offset_from_pointing_arcmin": [
+        -1.3671851250205977,
+        24.485049350880743,
+        24.523189777864197
+      ]
+    },
+    {
+      "archive": "CFHT",
+      "frame_id": "1332631p",
+      "obs_code": "T14",
+      "filter": "r.MP9601",
+      "exptime_s": 240.07,
+      "utc_mid_iso": "2011-09-03T10:49:37.398",
+      "jd_mid_utc": 2455807.951127294,
+      "ra_deg": 40.0460954693563,
+      "dec_deg": 13.69051491748609,
+      "ra_hms": "02:40:11.063",
+      "dec_dms": "+13:41:25.85",
+      "vra_cosd_arcsec_hr": 0.3517466717487159,
+      "vdec_arcsec_hr": 0.064391203153491,
+      "total_rate_arcsec_hr": 0.3575918736910181,
+      "trail_arcsec": 0.023846411421389643,
+      "sigma_ra_infl_arcsec": 0.36568539283977136,
+      "sigma_dec_infl_arcsec": 0.204995642300075,
+      "err_ellipse_raw_arcsec": [
+        0.32519400885698885,
+        0.15625690424388547,
+        73.31064979299182
+      ],
+      "err_ellipse_infl_arcsec": [
+        0.37786610544837945,
+        0.18156603826617027,
+        73.31064979299182
+      ],
+      "search_window_arcsec": [
+        1.5,
+        1.5,
+        73.31064979299182
+      ],
+      "diff_3tracklet_arcsec": [
+        2.1470035262706375,
+        1.9960583568540358
+      ],
+      "sigma_3tracklet_maj_arcsec": 6.481344601049614,
+      "diff_uniform_wt_arcsec": [
+        -0.11995631804753416,
+        -0.008855045701494646
+      ],
+      "r_helio_au": 4.956859863264729,
+      "delta_au": 4.244392929730532,
+      "phase_deg": 10.123264370034683,
+      "pred_r_mag": 24.67260801668214,
+      "pred_band_mag": 24.67260801668214,
+      "offset_from_pointing_arcmin": [
+        1.2224797782852643,
+        25.247575049165363,
+        25.27715376919549
+      ]
+    },
+    {
+      "archive": "CFHT",
+      "frame_id": "1332800p",
+      "obs_code": "T14",
+      "filter": "r.MP9601",
+      "exptime_s": 240.114,
+      "utc_mid_iso": "2011-09-04T12:18:27.981",
+      "jd_mid_utc": 2455809.0128238485,
+      "ra_deg": 40.0489030675044,
+      "dec_deg": 13.689778429307642,
+      "ra_hms": "02:40:11.737",
+      "dec_dms": "+13:41:23.20",
+      "vra_cosd_arcsec_hr": -0.3097493570090852,
+      "vdec_arcsec_hr": -0.13078145465783564,
+      "total_rate_arcsec_hr": 0.3362267881206987,
+      "trail_arcsec": 0.022425766389670403,
+      "sigma_ra_infl_arcsec": 0.36508433034615406,
+      "sigma_dec_infl_arcsec": 0.20614917747836548,
+      "err_ellipse_raw_arcsec": [
+        0.3243970279496163,
+        0.15798695454966968,
+        73.44717974712312
+      ],
+      "err_ellipse_infl_arcsec": [
+        0.37694003650681407,
+        0.18357630707024275,
+        73.44717974712312
+      ],
+      "search_window_arcsec": [
+        1.5,
+        1.5,
+        73.44717974712312
+      ],
+      "diff_3tracklet_arcsec": [
+        2.131566590171374,
+        2.0081409758233804
+      ],
+      "sigma_3tracklet_maj_arcsec": 6.495165853333626,
+      "diff_uniform_wt_arcsec": [
+        -0.1198663802516598,
+        -0.008270619446903993
+      ],
+      "r_helio_au": 4.956965449655315,
+      "delta_au": 4.231127795442946,
+      "phase_deg": 10.009698458605124,
+      "pred_r_mag": 24.66129338556261,
+      "pred_band_mag": 24.66129338556261,
+      "offset_from_pointing_arcmin": [
+        2.60062365542988,
+        25.62002575845849,
+        25.751678843548394
+      ]
+    },
+    {
+      "archive": "CFHT",
+      "frame_id": "1332806p",
+      "obs_code": "T14",
+      "filter": "r.MP9601",
+      "exptime_s": 240.075,
+      "utc_mid_iso": "2011-09-04T13:02:51.647",
+      "jd_mid_utc": 2455809.043653323,
+      "ra_deg": 40.048831606621,
+      "dec_deg": 13.689748856941273,
+      "ra_hms": "02:40:11.720",
+      "dec_dms": "+13:41:23.10",
+      "vra_cosd_arcsec_hr": -0.36286382237740783,
+      "vdec_arcsec_hr": -0.15727723175018582,
+      "total_rate_arcsec_hr": 0.39548233995634324,
+      "trail_arcsec": 0.026373728545838637,
+      "sigma_ra_infl_arcsec": 0.3650674558316163,
+      "sigma_dec_infl_arcsec": 0.20618290190970873,
+      "err_ellipse_raw_arcsec": [
+        0.3243743681747351,
+        0.15803718715945275,
+        73.45122474693532
+      ],
+      "err_ellipse_infl_arcsec": [
+        0.3769137064987221,
+        0.1836346759211694,
+        73.45122474693532
+      ],
+      "search_window_arcsec": [
+        1.5,
+        1.5,
+        73.45122474693532
+      ],
+      "diff_3tracklet_arcsec": [
+        2.1311207004801496,
+        2.0084932398589217
+      ],
+      "sigma_3tracklet_maj_arcsec": 6.495602577689592,
+      "diff_uniform_wt_arcsec": [
+        -0.1198638174833432,
+        -0.008253676200098425
+      ],
+      "r_helio_au": 4.956968525237323,
+      "delta_au": 4.230742330324971,
+      "phase_deg": 10.006259949517835,
+      "pred_r_mag": 24.660958424659608,
+      "pred_band_mag": 24.660958424659608,
+      "offset_from_pointing_arcmin": [
+        2.5964581352653813,
+        25.618251416476348,
+        25.749493208332822
+      ]
+    },
+    {
+      "archive": "CFHT",
+      "frame_id": "1332813p",
+      "obs_code": "T14",
+      "filter": "r.MP9601",
+      "exptime_s": 240.065,
+      "utc_mid_iso": "2011-09-04T14:17:35.552",
+      "jd_mid_utc": 2455809.095550365,
+      "ra_deg": 40.048692369957635,
+      "dec_deg": 13.689686340501586,
+      "ra_hms": "02:40:11.686",
+      "dec_dms": "+13:41:22.87",
+      "vra_cosd_arcsec_hr": -0.4100678760865637,
+      "vdec_arcsec_hr": -0.20438290746227494,
+      "total_rate_arcsec_hr": 0.4581790434544974,
+      "trail_arcsec": 0.03055354224080664,
+      "sigma_ra_infl_arcsec": 0.36503896859226315,
+      "sigma_dec_infl_arcsec": 0.20623955991692094,
+      "err_ellipse_raw_arcsec": [
+        0.3243361385319813,
+        0.1581216452747792,
+        73.45805234304086
+      ],
+      "err_ellipse_infl_arcsec": [
+        0.37686928475100645,
+        0.1837328138272892,
+        73.45805234304086
+      ],
+      "search_window_arcsec": [
+        1.5,
+        1.5,
+        73.45805234304086
+      ],
+      "diff_3tracklet_arcsec": [
+        2.13036861596409,
+        2.0090852463603426
+      ],
+      "sigma_3tracklet_maj_arcsec": 6.496275017468635,
+      "diff_uniform_wt_arcsec": [
+        -0.11985940952476773,
+        -0.008225151113805396
+      ],
+      "r_helio_au": 4.956973703762675,
+      "delta_au": 4.230096954950937,
+      "phase_deg": 10.000452402323427,
+      "pred_r_mag": 24.660395505127088,
+      "pred_band_mag": 24.660395505127088,
+      "offset_from_pointing_arcmin": [
+        2.5883419538510952,
+        25.614500430095113,
+        25.744944093033265
+      ]
+    },
+    {
+      "archive": "CFHT",
+      "frame_id": "1332977p",
+      "obs_code": "T14",
+      "filter": "r.MP9601",
+      "exptime_s": 240.124,
+      "utc_mid_iso": "2011-09-05T13:35:59.381",
+      "jd_mid_utc": 2455810.0666595064,
+      "ra_deg": 40.047864490694295,
+      "dec_deg": 13.68792892679775,
+      "ra_hms": "02:40:11.487",
+      "dec_dms": "+13:41:16.54",
+      "vra_cosd_arcsec_hr": -0.8907243277016685,
+      "vdec_arcsec_hr": -0.3276856768650305,
+      "total_rate_arcsec_hr": 0.9490878414467665,
+      "trail_arcsec": 0.06330521356654538,
+      "sigma_ra_infl_arcsec": 0.3644844026198704,
+      "sigma_dec_infl_arcsec": 0.20730398394775773,
+      "err_ellipse_raw_arcsec": [
+        0.32359974055800306,
+        0.15970589456544432,
+        73.58837050289566
+      ],
+      "err_ellipse_infl_arcsec": [
+        0.37601361143935697,
+        0.18557366603618167,
+        73.58837050289566
+      ],
+      "search_window_arcsec": [
+        1.5,
+        1.5,
+        73.58837050289566
+      ],
+      "diff_3tracklet_arcsec": [
+        2.116087605335221,
+        2.0201125457411706
+      ],
+      "sigma_3tracklet_maj_arcsec": 6.509192614573482,
+      "diff_uniform_wt_arcsec": [
+        -0.11977549144684026,
+        -0.00768889464737299
+      ],
+      "r_helio_au": 4.957070887711581,
+      "delta_au": 4.218120255867091,
+      "phase_deg": 9.893248876999312,
+      "pred_r_mag": 24.649954291202214,
+      "pred_band_mag": 24.649954291202214,
+      "offset_from_pointing_arcmin": [
+        0.356449980990807,
+        24.725755607865025,
+        24.728324790992556
+      ]
+    },
+    {
+      "archive": "DECam",
+      "frame_id": "c4d_170323_060453_ooi_VR_vx.fits.fz",
+      "obs_code": "W84",
+      "filter": "VR DECam c0007 6300.0 2600.0",
+      "exptime_s": 220.0,
+      "utc_mid_iso": "2017-03-23T06:02:18.193",
+      "jd_mid_utc": 2457835.751599454,
+      "ra_deg": 200.34362332479068,
+      "dec_deg": -7.206998877711391,
+      "ra_hms": "13:21:22.470",
+      "dec_dms": "-07:12:25.20",
+      "vra_cosd_arcsec_hr": -16.462664697141907,
+      "vdec_arcsec_hr": 5.927483428731506,
+      "total_rate_arcsec_hr": 17.497268036136642,
+      "trail_arcsec": 1.0692774910972391,
+      "sigma_ra_infl_arcsec": 0.13571478100648474,
+      "sigma_dec_infl_arcsec": 0.12764625462100146,
+      "err_ellipse_raw_arcsec": [
+        0.14749140785373677,
+        0.06289317208863475,
+        132.46347022023656
+      ],
+      "err_ellipse_infl_arcsec": [
+        0.17138078302450954,
+        0.07308006097639515,
+        132.46347022023656
+      ],
+      "search_window_arcsec": [
+        1.5,
+        1.5,
+        132.46347022023656
+      ],
+      "diff_3tracklet_arcsec": [
+        0.5196529862929248,
+        -1.161877119222865
+      ],
+      "sigma_3tracklet_maj_arcsec": 4.087390286481955,
+      "diff_uniform_wt_arcsec": [
+        0.035354947907037505,
+        -0.018142861481962314
+      ],
+      "r_helio_au": 5.4562388164152935,
+      "delta_au": 4.489653786751292,
+      "phase_deg": 3.143807119837896,
+      "pred_r_mag": 24.66608285554556,
+      "pred_band_mag": 24.66608285554556,
+      "offset_from_pointing_arcmin": [
+        -0.7292927657039736,
+        -27.52493266268349,
+        27.534592534180863
+      ]
+    },
+    {
+      "archive": "DECam",
+      "frame_id": "c4d_170323_063657_ooi_VR_v1.fits.fz",
+      "obs_code": "W84",
+      "filter": "VR DECam c0007 6300.0 2600.0",
+      "exptime_s": 200.0,
+      "utc_mid_iso": "2017-03-23T06:34:29.490",
+      "jd_mid_utc": 2457835.7739524264,
+      "ra_deg": 200.34115036515064,
+      "dec_deg": -7.206114820285139,
+      "ra_hms": "13:21:21.876",
+      "dec_dms": "-07:12:22.01",
+      "vra_cosd_arcsec_hr": -16.463328668049403,
+      "vdec_arcsec_hr": 5.937465731236102,
+      "total_rate_arcsec_hr": 17.501276814616137,
+      "trail_arcsec": 0.9722931563675631,
+      "sigma_ra_infl_arcsec": 0.1357816989891032,
+      "sigma_dec_infl_arcsec": 0.12763977069989818,
+      "err_ellipse_raw_arcsec": [
+        0.14752525716090012,
+        0.06291100889638802,
+        132.44086054573586
+      ],
+      "err_ellipse_infl_arcsec": [
+        0.1714201149479816,
+        0.0731007868351004,
+        132.44086054573586
+      ],
+      "search_window_arcsec": [
+        1.5,
+        1.5,
+        132.44086054573586
+      ],
+      "diff_3tracklet_arcsec": [
+        0.5193547599054408,
+        -1.1615675236640755
+      ],
+      "sigma_3tracklet_maj_arcsec": 4.086710296536491,
+      "diff_uniform_wt_arcsec": [
+        0.03538548906336718,
+        -0.01815402526545995
+      ],
+      "r_helio_au": 5.4562384458433515,
+      "delta_au": 4.489571813955712,
+      "phase_deg": 3.1394546314334093,
+      "pred_r_mag": 24.665771281400414,
+      "pred_band_mag": 24.665771281400414,
+      "offset_from_pointing_arcmin": [
+        -0.8467367403189936,
+        -27.361889217108324,
+        27.37498757327051
+      ]
+    },
+    {
+      "archive": "DECam",
+      "frame_id": "c4d_170324_062642_ooi_VR_v1.fits.fz",
+      "obs_code": "W84",
+      "filter": "VR DECam c0007 6300.0 2600.0",
+      "exptime_s": 250.0,
+      "utc_mid_iso": "2017-03-24T06:23:50.867",
+      "jd_mid_utc": 2457836.766560962,
+      "ra_deg": 200.2335386371617,
+      "dec_deg": -7.166583484824801,
+      "ra_hms": "13:20:56.049",
+      "dec_dms": "-07:09:59.70",
+      "vra_cosd_arcsec_hr": -16.690323514264033,
+      "vdec_arcsec_hr": 6.0246948645286125,
+      "total_rate_arcsec_hr": 17.744403264733148,
+      "trail_arcsec": 1.2322502267175797,
+      "sigma_ra_infl_arcsec": 0.13864324481525364,
+      "sigma_dec_infl_arcsec": 0.1273066839144662,
+      "err_ellipse_raw_arcsec": [
+        0.14895309394526007,
+        0.06366466519631836,
+        131.46330900295504
+      ],
+      "err_ellipse_infl_arcsec": [
+        0.17307922031347836,
+        0.0739765138262042,
+        131.46330900295504
+      ],
+      "search_window_arcsec": [
+        1.5,
+        1.5,
+        131.46330900295504
+      ],
+      "diff_3tracklet_arcsec": [
+        0.5061879390395945,
+        -1.1478062415790191
+      ],
+      "sigma_3tracklet_maj_arcsec": 4.056860307343767,
+      "diff_uniform_wt_arcsec": [
+        0.03675490244915282,
+        -0.018653198329943166
+      ],
+      "r_helio_au": 5.456221744229093,
+      "delta_au": 4.486061767564161,
+      "phase_deg": 2.9483564475497293,
+      "pred_r_mag": 24.6519877929885,
+      "pred_band_mag": 24.6519877929885,
+      "offset_from_pointing_arcmin": [
+        -0.8137742072100641,
+        -27.82834242282135,
+        27.840238333428807
+      ]
+    },
+    {
+      "archive": "DECam",
+      "frame_id": "c4d_170324_064039_ooi_VR_vx.fits.fz",
+      "obs_code": "W84",
+      "filter": "VR DECam c0007 6300.0 2600.0",
+      "exptime_s": 250.0,
+      "utc_mid_iso": "2017-03-24T06:37:45.577",
+      "jd_mid_utc": 2457836.7762219612,
+      "ra_deg": 200.23245525434055,
+      "dec_deg": -7.166195317920218,
+      "ra_hms": "13:20:55.789",
+      "dec_dms": "-07:09:58.30",
+      "vra_cosd_arcsec_hr": -16.688516121032787,
+      "vdec_arcsec_hr": 6.028924248155931,
+      "total_rate_arcsec_hr": 17.74413981888031,
+      "trail_arcsec": 1.2322319318666883,
+      "sigma_ra_infl_arcsec": 0.13867120821662912,
+      "sigma_dec_infl_arcsec": 0.12730358103230222,
+      "err_ellipse_raw_arcsec": [
+        0.14896744729379421,
+        0.06367159291781811,
+        131.45390134016273
+      ],
+      "err_ellipse_infl_arcsec": [
+        0.17309589849254386,
+        0.07398456363976609,
+        131.45390134016273
+      ],
+      "search_window_arcsec": [
+        1.5,
+        1.5,
+        131.45390134016273
+      ],
+      "diff_3tracklet_arcsec": [
+        0.5060615180988104,
+        -1.1476721348245178
+      ],
+      "sigma_3tracklet_maj_arcsec": 4.0565220028280775,
+      "diff_uniform_wt_arcsec": [
+        0.03676814644159388,
+        -0.01865808708814143
+      ],
+      "r_helio_au": 5.456221579309287,
+      "delta_au": 4.486029344582023,
+      "phase_deg": 2.94646320231721,
+      "pred_r_mag": 24.651850899271114,
+      "pred_band_mag": 24.651850899271114,
+      "offset_from_pointing_arcmin": [
+        -0.9179576364130979,
+        -27.780052408546414,
+        27.795214660869856
+      ]
+    },
+    {
+      "archive": "DECam",
+      "frame_id": "c4d_170324_074328_ooi_VR_vx.fits.fz",
+      "obs_code": "W84",
+      "filter": "VR DECam c0007 6300.0 2600.0",
+      "exptime_s": 230.0,
+      "utc_mid_iso": "2017-03-24T07:40:42.272",
+      "jd_mid_utc": 2457836.819933703,
+      "ra_deg": 200.22755709237762,
+      "dec_deg": -7.16443569441329,
+      "ra_hms": "13:20:54.614",
+      "dec_dms": "-07:09:51.97",
+      "vra_cosd_arcsec_hr": -16.660362885883664,
+      "vdec_arcsec_hr": 6.0473987018667685,
+      "total_rate_arcsec_hr": 17.723958997601798,
+      "trail_arcsec": 1.1323640470690037,
+      "sigma_ra_infl_arcsec": 0.13879803686091294,
+      "sigma_dec_infl_arcsec": 0.12728958816779254,
+      "err_ellipse_raw_arcsec": [
+        0.14903268125779143,
+        0.06370288456365346,
+        131.41128524756036
+      ],
+      "err_ellipse_infl_arcsec": [
+        0.17317169848653893,
+        0.07402092363417813,
+        131.41128524756036
+      ],
+      "search_window_arcsec": [
+        1.5,
+        1.5,
+        131.41128524756036
+      ],
+      "diff_3tracklet_arcsec": [
+        0.5054895150853799,
+        -1.1470649551643675
+      ],
+      "sigma_3tracklet_maj_arcsec": 4.0552136477581096,
+      "diff_uniform_wt_arcsec": [
+        0.03682808010977002,
+        -0.018680197593567982
+      ],
+      "r_helio_au": 5.4562208325506285,
+      "delta_au": 4.485884626579395,
+      "phase_deg": 2.9379006002529593,
+      "pred_r_mag": 24.651232325560425,
+      "pred_band_mag": 24.651232325560425,
+      "offset_from_pointing_arcmin": [
+        -1.2566854319391956,
+        -27.72780833146406,
+        27.756271600149326
+      ]
+    },
+    {
+      "archive": "DECam",
+      "frame_id": "c4d_170325_052834_ooi_VR_v1.fits.fz",
+      "obs_code": "W84",
+      "filter": "VR DECam c0007 6300.0 2600.0",
+      "exptime_s": 210.0,
+      "utc_mid_iso": "2017-03-25T05:26:04.549",
+      "jd_mid_utc": 2457837.726441542,
+      "ra_deg": 200.12819036530388,
+      "dec_deg": -7.127809821927668,
+      "ra_hms": "13:20:30.766",
+      "dec_dms": "-07:07:40.12",
+      "vra_cosd_arcsec_hr": -16.89715596275099,
+      "vdec_arcsec_hr": 6.093341303621713,
+      "total_rate_arcsec_hr": 17.962257315603562,
+      "trail_arcsec": 1.0477983434102078,
+      "sigma_ra_infl_arcsec": 0.14148218102577517,
+      "sigma_dec_infl_arcsec": 0.12701436160324048,
+      "err_ellipse_raw_arcsec": [
+        0.15045163265957473,
+        0.06433086844527272,
+        130.5259201860356
+      ],
+      "err_ellipse_infl_arcsec": [
+        0.17482047929248595,
+        0.07475062288191608,
+        130.5259201860356
+      ],
+      "search_window_arcsec": [
+        1.5,
+        1.5,
+        130.5259201860356
+      ],
+      "diff_3tracklet_arcsec": [
+        0.493693004758456,
+        -1.1344746899915492
+      ],
+      "sigma_3tracklet_maj_arcsec": 4.028399493965522,
+      "diff_uniform_wt_arcsec": [
+        0.03808332786795785,
+        -0.019141959067425773
+      ],
+      "r_helio_au": 5.456205135726805,
+      "delta_au": 4.482942041546427,
+      "phase_deg": 2.7625299512739607,
+      "pred_r_mag": 24.638435176612706,
+      "pred_band_mag": 24.638435176612706,
+      "offset_from_pointing_arcmin": [
+        -0.1945627566623493,
+        -28.268589315660062,
+        28.269258861238832
+      ]
+    }
+  ]
+}

@@ -1,0 +1,449 @@
+{
+  "radial_rms_arcsec": {
+    "original": 0.3364403961410674,
+    "review": 0.34130967381145233
+  },
+  "predictions": {
+    "n": 65,
+    "median_arcsec": 0.04599004391086552,
+    "max_arcsec": 0.0862376731349201,
+    "max_midtime_difference_s": 0.0004482222720980644
+  },
+  "added_to_refit": [
+    "2011_Sep_all7",
+    "2017_Mar_clean4"
+  ],
+  "july_2010": [
+    {
+      "frame": "1214581p",
+      "date": "2010-07-08",
+      "in_review_stack": true,
+      "shift_from_original": [
+        0.8262565471694852,
+        0.06704222400033544
+      ],
+      "distance_to_original_peak": 0.1578406046490687,
+      "distance_to_review_peak": 0.12891394723681113
+    },
+    {
+      "frame": "1214583p",
+      "date": "2010-07-08",
+      "in_review_stack": true,
+      "shift_from_original": [
+        0.8262897506981742,
+        0.06706619999992114
+      ],
+      "distance_to_original_peak": 0.15780071163561207,
+      "distance_to_review_peak": 0.12885913467839066
+    },
+    {
+      "frame": "1214585p",
+      "date": "2010-07-08",
+      "in_review_stack": true,
+      "shift_from_original": [
+        0.8263510655342688,
+        0.06710857200022957
+      ],
+      "distance_to_original_peak": 0.15772847957076747,
+      "distance_to_review_peak": 0.12880428274657305
+    },
+    {
+      "frame": "1214587p",
+      "date": "2010-07-08",
+      "in_review_stack": true,
+      "shift_from_original": [
+        0.8263592171319115,
+        0.06714417599997802
+      ],
+      "distance_to_original_peak": 0.15769628648840928,
+      "distance_to_review_peak": 0.1287493930211175
+    },
+    {
+      "frame": "1214589p",
+      "date": "2010-07-08",
+      "in_review_stack": true,
+      "shift_from_original": [
+        0.826416752626882,
+        0.06717913200047221
+      ],
+      "distance_to_original_peak": 0.15763212809742105,
+      "distance_to_review_peak": 0.1286944934831383
+    },
+    {
+      "frame": "1214591p",
+      "date": "2010-07-08",
+      "in_review_stack": true,
+      "shift_from_original": [
+        0.8264628421075344,
+        0.06721225200001513
+      ],
+      "distance_to_original_peak": 0.1575768769184021,
+      "distance_to_review_peak": 0.12864008721274406
+    },
+    {
+      "frame": "1214593p",
+      "date": "2010-07-08",
+      "in_review_stack": true,
+      "shift_from_original": [
+        0.8265005088429879,
+        0.0672749280004048
+      ],
+      "distance_to_original_peak": 0.15750488053095207,
+      "distance_to_review_peak": 0.12858516021157915
+    },
+    {
+      "frame": "1214595p",
+      "date": "2010-07-08",
+      "in_review_stack": false,
+      "shift_from_original": [
+        0.8265436438804421,
+        0.06730614000058921
+      ],
+      "distance_to_original_peak": 0.15745300893630615,
+      "distance_to_review_peak": 0.12852205798793978
+    },
+    {
+      "frame": "1214597p",
+      "date": "2010-07-08",
+      "in_review_stack": false,
+      "shift_from_original": [
+        0.8265556828984629,
+        0.06736996800027484
+      ],
+      "distance_to_original_peak": 0.15739698609839756,
+      "distance_to_review_peak": 0.12846737100578584
+    },
+    {
+      "frame": "1214599p",
+      "date": "2010-07-08",
+      "in_review_stack": true,
+      "shift_from_original": [
+        0.8266159868933964,
+        0.06739660800008096
+      ],
+      "distance_to_original_peak": 0.1573372770830639,
+      "distance_to_review_peak": 0.12840367818412593
+    },
+    {
+      "frame": "1214601p",
+      "date": "2010-07-08",
+      "in_review_stack": true,
+      "shift_from_original": [
+        0.8266637680959028,
+        0.06745442400006851
+      ],
+      "distance_to_original_peak": 0.157262298130521,
+      "distance_to_review_peak": 0.12834905721342454
+    },
+    {
+      "frame": "1214603p",
+      "date": "2010-07-08",
+      "in_review_stack": true,
+      "shift_from_original": [
+        0.8266897729089405,
+        0.06746673600028785
+      ],
+      "distance_to_original_peak": 0.15723593004155165,
+      "distance_to_review_peak": 0.12829457574162906
+    },
+    {
+      "frame": "1214605p",
+      "date": "2010-07-08",
+      "in_review_stack": true,
+      "shift_from_original": [
+        0.8267103422608395,
+        0.0675130320001216
+      ],
+      "distance_to_original_peak": 0.1571875153492704,
+      "distance_to_review_peak": 0.12823906231599824
+    },
+    {
+      "frame": "1214607p",
+      "date": "2010-07-08",
+      "in_review_stack": true,
+      "shift_from_original": [
+        0.8267490170007007,
+        0.06756458399959087
+      ],
+      "distance_to_original_peak": 0.15712324224477914,
+      "distance_to_review_peak": 0.12818467803568673
+    },
+    {
+      "frame": "1214609p",
+      "date": "2010-07-08",
+      "in_review_stack": true,
+      "shift_from_original": [
+        0.8268139674685442,
+        0.06758650799980614
+      ],
+      "distance_to_original_peak": 0.1570640391600274,
+      "distance_to_review_peak": 0.1281301005510668
+    },
+    {
+      "frame": "1214611p",
+      "date": "2010-07-08",
+      "in_review_stack": true,
+      "shift_from_original": [
+        0.826846594827053,
+        0.06764137200034881
+      ],
+      "distance_to_original_peak": 0.15700124146239725,
+      "distance_to_review_peak": 0.1280744793056968
+    },
+    {
+      "frame": "1214791p",
+      "date": "2010-07-10",
+      "in_review_stack": false,
+      "shift_from_original": [
+        0.8403576316735415,
+        0.08205883200060882
+      ],
+      "distance_to_original_peak": 0.1372571331634684,
+      "distance_to_review_peak": 0.10834114628728975
+    },
+    {
+      "frame": "1214793p",
+      "date": "2010-07-10",
+      "in_review_stack": false,
+      "shift_from_original": [
+        0.8403865906895145,
+        0.08209637999971875
+      ],
+      "distance_to_original_peak": 0.13720978601182732,
+      "distance_to_review_peak": 0.10828753286469439
+    },
+    {
+      "frame": "1214795p",
+      "date": "2010-07-10",
+      "in_review_stack": false,
+      "shift_from_original": [
+        0.840415477722996,
+        0.08213068800015932
+      ],
+      "distance_to_original_peak": 0.1371649394230146,
+      "distance_to_review_peak": 0.10823379636602176
+    },
+    {
+      "frame": "1214797p",
+      "date": "2010-07-10",
+      "in_review_stack": false,
+      "shift_from_original": [
+        0.8404575024620649,
+        0.08219588399995814
+      ],
+      "distance_to_original_peak": 0.13708812262147752,
+      "distance_to_review_peak": 0.10818013579436718
+    },
+    {
+      "frame": "1215115p",
+      "date": "2010-07-12",
+      "in_review_stack": true,
+      "shift_from_original": [
+        0.8539205145871372,
+        0.09696776399996665
+      ],
+      "distance_to_original_peak": 0.11711032041563041,
+      "distance_to_review_peak": 0.08853114762652134
+    },
+    {
+      "frame": "1215123p",
+      "date": "2010-07-12",
+      "in_review_stack": true,
+      "shift_from_original": [
+        0.8540620242602612,
+        0.09714916799978823
+      ],
+      "distance_to_original_peak": 0.11688047957883728,
+      "distance_to_review_peak": 0.0883112066131852
+    },
+    {
+      "frame": "1215128p",
+      "date": "2010-07-12",
+      "in_review_stack": true,
+      "shift_from_original": [
+        0.8541612259596322,
+        0.09724348800039806
+      ],
+      "distance_to_original_peak": 0.11674432778632735,
+      "distance_to_review_peak": 0.08817580286995173
+    },
+    {
+      "frame": "1215131p",
+      "date": "2010-07-12",
+      "in_review_stack": true,
+      "shift_from_original": [
+        0.8542058753912543,
+        0.09731689200007665
+      ],
+      "distance_to_original_peak": 0.11665951727026877,
+      "distance_to_review_peak": 0.0880984715050313
+    },
+    {
+      "frame": "1215138p",
+      "date": "2010-07-12",
+      "in_review_stack": true,
+      "shift_from_original": [
+        0.85433936820961,
+        0.09744987599988875
+      ],
+      "distance_to_original_peak": 0.11647169468740483,
+      "distance_to_review_peak": 0.08791788299414838
+    },
+    {
+      "frame": "1215140p",
+      "date": "2010-07-12",
+      "in_review_stack": true,
+      "shift_from_original": [
+        0.8543549770778464,
+        0.09749296799945739
+      ],
+      "distance_to_original_peak": 0.11642879457607647,
+      "distance_to_review_peak": 0.0878664337024725
+    },
+    {
+      "frame": "1215142p",
+      "date": "2010-07-12",
+      "in_review_stack": true,
+      "shift_from_original": [
+        0.8544085230631261,
+        0.09752576399977286
+      ],
+      "distance_to_original_peak": 0.11636907588067294,
+      "distance_to_review_peak": 0.0878144110069231
+    },
+    {
+      "frame": "1215144p",
+      "date": "2010-07-12",
+      "in_review_stack": true,
+      "shift_from_original": [
+        0.854434318110059,
+        0.09754772399999112
+      ],
+      "distance_to_original_peak": 0.11633562398970272,
+      "distance_to_review_peak": 0.08776299997917786
+    },
+    {
+      "frame": "1215146p",
+      "date": "2010-07-12",
+      "in_review_stack": true,
+      "shift_from_original": [
+        0.8544638205422997,
+        0.09761468399993589
+      ],
+      "distance_to_original_peak": 0.11626555161137403,
+      "distance_to_review_peak": 0.08771158170466098
+    },
+    {
+      "frame": "1215148p",
+      "date": "2010-07-12",
+      "in_review_stack": true,
+      "shift_from_original": [
+        0.8545224417864972,
+        0.09763282799983841
+      ],
+      "distance_to_original_peak": 0.11621367768545508,
+      "distance_to_review_peak": 0.08766011132032461
+    },
+    {
+      "frame": "1215150p",
+      "date": "2010-07-12",
+      "in_review_stack": true,
+      "shift_from_original": [
+        0.854542693856544,
+        0.09768366000004747
+      ],
+      "distance_to_original_peak": 0.11616187395791464,
+      "distance_to_review_peak": 0.08760862767123266
+    }
+  ],
+  "catalogue_arcsec": {
+    "S85294b": {
+      "initial_nearest": {
+        "id": 55504,
+        "label": "S2003_J10 2003J10 55065",
+        "sep_arcsec": 368.2041897667527,
+        "dra_arcsec": 367.4270404454632,
+        "ddec_arcsec": 23.91015080000045
+      },
+      "rechecked": {
+        "501": 8067.807459904301,
+        "503": 7714.280364661826,
+        "504": 8418.576278257891,
+        "506": 5421.163718564624,
+        "511": 12545.73221589778,
+        "512": 12116.92410421028,
+        "529": 10296.716654812553,
+        "536": 11405.704409082053,
+        "540": 6821.437655188943,
+        "55510": 7401.149931822494,
+        "55522": 5648.824279471305
+      }
+    },
+    "j4c1111": {
+      "initial_nearest": {
+        "id": 55526,
+        "label": "S2017_J11 2017J11",
+        "sep_arcsec": 315.0555343933939,
+        "dra_arcsec": 75.48185733302599,
+        "ddec_arcsec": -305.87984399999897
+      },
+      "rechecked": {
+        "501": 7909.174937181116,
+        "503": 8246.677132318866,
+        "504": 7413.508129367755,
+        "506": 6908.786013789133,
+        "511": 1194.8032346300088,
+        "512": 6110.978818345221,
+        "529": 14118.912445930946,
+        "536": 11640.099171081642,
+        "540": 6060.575100573439,
+        "55510": 10482.433568121976,
+        "55522": 11194.918656091375
+      }
+    },
+    "j3c023a": {
+      "initial_nearest": {
+        "id": 510,
+        "label": "Lysithea JX",
+        "sep_arcsec": 434.56898580329363,
+        "dra_arcsec": 420.92004506020896,
+        "ddec_arcsec": -108.05794320000217
+      },
+      "rechecked": {
+        "501": 1964.8516383834274,
+        "503": 1937.9340784891103,
+        "504": 2306.3056104869606,
+        "506": 3921.2116740607257,
+        "511": 1017.0053900915793,
+        "512": 8718.468280095432,
+        "529": 6016.653137755068,
+        "536": 8016.343818713809,
+        "540": 11328.141668649743,
+        "55510": 2874.491641605225,
+        "55522": 11094.384479985276
+      }
+    },
+    "j1150c8": {
+      "initial_nearest": {
+        "id": 55526,
+        "label": "S2017_J11 2017J11",
+        "sep_arcsec": 727.9084462195658,
+        "dra_arcsec": -653.6584291538097,
+        "ddec_arcsec": 320.2832559999919
+      },
+      "rechecked": {
+        "501": 8914.702722934942,
+        "503": 8499.229480263715,
+        "504": 8683.306592594325,
+        "506": 9564.773071975857,
+        "511": 1786.9973950291117,
+        "512": 13853.34924717906,
+        "529": 4137.499641443238,
+        "536": 13373.814089279835,
+        "540": 7269.220196434353,
+        "55510": 5756.237020206772,
+        "55522": 7716.0063370063635
+      }
+    }
+  }
+}

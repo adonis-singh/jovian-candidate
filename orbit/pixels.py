@@ -1,4 +1,4 @@
-"""Fixed-position test on the aligned CFHT stamps. No optical data enter the orbit fit."""
+"""Fixed-position test on the aligned CFHT stamps. The fit uses only the 16 MPC positions."""
 
 import numpy as np
 from scipy.ndimage import gaussian_filter, map_coordinates

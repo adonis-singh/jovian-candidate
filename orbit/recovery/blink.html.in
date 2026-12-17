@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Candidate A · 23 March 2017</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:var(--foreground,#20272c);font:14px/1.5 system-ui,sans-serif}
+main{max-width:740px;margin:auto}section{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+button{color:inherit;background:transparent;font:inherit;cursor:pointer;padding:5px 12px;border-radius:6px;border:1px solid var(--border,#bbb)}
+button[aria-pressed=true]{background:var(--foreground,#212628);color:var(--background,#fff);border-color:transparent}
+figure{margin:10px 0;display:grid;grid-template-columns:1fr 1fr;gap:8px}figure.one{grid-template-columns:1fr;max-width:480px;margin:10px auto}
+canvas{display:block;width:100%;border-radius:var(--radius,6px)}
+small,p{font-size:13px;color:var(--muted-foreground,#575e63);margin:7px 0}
+output{font-variant-numeric:tabular-nums}nav{display:flex;gap:5px}label{cursor:pointer}
+</style>
+<main>
+<section><strong>23 March 2017 · Cerro Tololo, Chile</strong><nav><button id="both" aria-pressed="true">Both</button><button id="play" aria-pressed="false">Blink</button></nav></section>
+<p>DECam took these images 32 minutes apart. The gold ticks mark where we expected to see the object in each exposure.</p>
+<figure></figure>
+<section><output></output><label><input id="marks" type="checkbox" checked> Show predictions</label></section>
+<small>We aligned the images with Gaia DR3, subtracted the background and smoothed both frames. North is up and east is left. DECam program 2017A-0367.</small>
+</main>
+<script>
+const data=INPUT_DATA;
+const holder=document.querySelector('figure'), marks=document.querySelector('#marks'), both=document.querySelector('#both'),play=document.querySelector('#play');
+let timer,mode=2;
+const imgs=data.images.map(d=>{let img=new Image();img.src='data:image/png;base64,'+d.png;return img});
+const frames=imgs.map(()=>{let c=document.createElement('canvas');c.width=670;c.height=588;holder.append(c);return c});
+function draw(){
+ holder.className=mode===2?'':'one';
+ frames.forEach((c,i)=>{
+ c.hidden=mode!==2&&i!==mode;c.style.display=c.hidden?'none':'block';
+ const ctx=c.getContext('2d');ctx.drawImage(imgs[i],0,0,670,530);
+ ctx.fillStyle='#111920';ctx.fillRect(0,530,670,58);ctx.font='26px system-ui';ctx.fillStyle='white';ctx.fillText(data.images[i].time+' UTC',22,568);
+ if(marks.checked){
+ const [x,y]=data.positions[i];ctx.strokeStyle='#ffcb56';ctx.lineWidth=3;
+ for(const [a,b] of [[1,0],[0,1],[-1,0],[0,-1]]){ctx.beginPath();ctx.moveTo(10*x+56*a,10*y+56*b);ctx.lineTo(10*x+86*a,10*y+86*b);ctx.stroke()}
+ }
+ });
+ document.querySelector('output').textContent='Predicted displacement  '+Math.hypot(...data.positions[0].map((x,j)=>x-data.positions[1][j])) .toFixed(1)+' pixels';
+ both.setAttribute('aria-pressed',mode===2);play.setAttribute('aria-pressed',!!timer);play.textContent=timer?'Pause':'Blink';
+}
+both.onclick=()=>{clearInterval(timer);timer=null;mode=2;draw()};
+play.onclick=()=>{if(timer){clearInterval(timer);timer=null}else{mode=0;timer=setInterval(()=>{mode=1-mode;draw()},850)}draw()};
+marks.onchange=draw;
+Promise.all(imgs.map(x=>x.decode())).then(draw)
+</script></html>
