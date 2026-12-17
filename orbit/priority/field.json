@@ -1,0 +1,44 @@
+[
+  {
+    "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/data/pub/CFHT/691381p.fits.fz",
+    "run": "03AH55",
+    "field": "Sheppard 0224_1",
+    "center_deg": [
+      133.59641666666667,
+      18.516444444444446
+    ],
+    "mid_mjd": 52694.4498616625,
+    "seconds_from_J24_observation": 1.8716397928074002,
+    "J24_from_center_deg": 0.26629636420643293,
+    "A_from_center_deg": 1.7752557472368693,
+    "A_from_J24_deg": 1.7412133745860994
+  },
+  {
+    "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/data/pub/CFHT/691385p.fits.fz",
+    "run": "03AH55",
+    "field": "Sheppard 0224_1",
+    "center_deg": [
+      133.5965,
+      18.516472222222223
+    ],
+    "mid_mjd": 52694.460250031945,
+    "seconds_from_J24_observation": 1.7307603266090155,
+    "J24_from_center_deg": 0.2654845486193085,
+    "A_from_center_deg": 1.7741133729897622,
+    "A_from_J24_deg": 1.7414193539172726
+  },
+  {
+    "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/data/pub/CFHT/691391p.fits.fz",
+    "run": "03AH55",
+    "field": "Sheppard 0224_1",
+    "center_deg": [
+      133.5965,
+      18.516472222222223
+    ],
+    "mid_mjd": 52694.47407857245,
+    "seconds_from_J24_observation": 0.7406599586829543,
+    "J24_from_center_deg": 0.2645499728205443,
+    "A_from_center_deg": 1.7726578977905887,
+    "A_from_J24_deg": 1.741600462579701
+  }
+]

@@ -1,0 +1,42 @@
+{
+  "dou05": {
+    "url": "https://minorplanetcenter.net/mpec/K26/K26C05.html",
+    "sha256": "6ab3f53cf4e238436a5169447d1d024409ccb70b58fa1992b173d365ec3286aa"
+  },
+  "dou09": {
+    "url": "https://minorplanetcenter.net/mpec/K26/K26C09.html",
+    "sha256": "393e182f066972eb1497ef52a0f35accffdeea7cc6fc861b3058e3968abc71fc"
+  },
+  "dou13": {
+    "url": "https://minorplanetcenter.net/mpec/K26/K26C13.html",
+    "sha256": "aef3465e73c6616523772c59bbd6ff9b9530924231cfe71d1f7384638065c0fa"
+  },
+  "dou16": {
+    "url": "https://minorplanetcenter.net/mpec/K26/K26C16.html",
+    "sha256": "6c1bbc408948b6006fc3464ba21205fc34379bfb83a2ca860d91de81ecbc217f"
+  },
+  "dou27": {
+    "url": "https://minorplanetcenter.net/mpec/K26/K26C27.html",
+    "sha256": "dfdabb2a5731a0267b21b8a112d9204ee32e240139230c8cbb4a1012cbf85314"
+  },
+  "programs": {
+    "url": "https://minorplanetcenter.net/iau/lists/ProgramCodes.txt",
+    "sha256": "1c312b552de14a1b741aa03dd4873bc2540c812bcd5a58b0d14f28c73f657baf"
+  },
+  "sat.gz": {
+    "url": "https://minorplanetcenter.net/iau/ECS/MPCAT-OBS/SatObs.txt.gz",
+    "sha256": "03b81b10f86d14051e8a682d271c22c251c611f1b1bd0f4f8ada939241e1f88d"
+  },
+  "itf.gz": {
+    "url": "https://minorplanetcenter.net/iau/ITF/itf.txt.gz",
+    "sha256": "cf69ecba571ff5e97d6fec578fcb890ea595b089b0abee49f57a394ce8083d06"
+  },
+  "removed.dat": {
+    "url": "https://minorplanetcenter.net/iau/obsalt/removed_obs.dat",
+    "sha256": "fc4a39034ca7626d96a49de2cf0b1acff739494eed34e461d880758a9eabcb8b"
+  },
+  "delete.dat": {
+    "url": "https://minorplanetcenter.net/iau/obsalt/todelete.dat",
+    "sha256": "93acd3a73c51f8a796c33608617671ed772c8ae92603a0a36d9c06339ae5f138"
+  }
+}

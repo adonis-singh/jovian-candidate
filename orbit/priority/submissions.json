@@ -1,0 +1,67 @@
+{
+  "2003-02-07T15:38:23.001_0000Dv1F_01": {
+    "candidate_count": 2,
+    "statuses": {
+      "P": 5,
+      "M": 6,
+      "I": 2
+    },
+    "published_designations": {
+      "S/2003 J 24": 5
+    }
+  },
+  "2003-02-08T17:49:50.000_0000EHxN_01": {
+    "candidate_count": 2,
+    "statuses": {
+      "P": 26,
+      "M": 20,
+      "I": 10
+    },
+    "published_designations": {
+      "Jupiter 47": 4,
+      "Jupiter 73": 4,
+      "Jupiter 25": 4,
+      "Jupiter 60": 4,
+      "S/2003 J 4": 4,
+      "S/2003 J 9": 4,
+      "S/2003 J 10": 2
+    }
+  },
+  "2021-09-14T02:53:23.001_0000EKMx_01": {
+    "candidate_count": 4,
+    "statuses": {
+      "P": 27,
+      "I": 74
+    },
+    "published_designations": {
+      "S/2016 J 4": 4,
+      "S/2010 J 4": 3,
+      "S/2016 J 3": 4,
+      "S/2021 J 8": 4,
+      "S/2017 J 13": 4,
+      "S/2021 J 7": 4,
+      "S/2017 J 11": 4
+    }
+  },
+  "2025-08-01T19:55:29.001_0000GyTk_01": {
+    "candidate_count": 4,
+    "statuses": {
+      "I": 48
+    },
+    "published_designations": {}
+  },
+  "2026-01-28T20:55:06.460_0000BkUR_01": {
+    "candidate_count": 4,
+    "statuses": {
+      "I": 150,
+      "P": 13,
+      "U": 1
+    },
+    "published_designations": {
+      "S/2010 J 4": 4,
+      "S/2017 J 17": 2,
+      "S/2011 J 4": 5,
+      "S/2017 J 14": 2
+    }
+  }
+}

@@ -1,0 +1,7 @@
+269 289.309140.875510-0.482349Magellan-Baade Telescope
+304 289.308580.875513-0.482346Las Campanas Observatory
+568 204.5278 0.94171 +0.33725 Maunakea
+807 289.1941 0.86560 -0.49980 Cerro Tololo Observatory, La Serena
+T09 204.523960.941711+0.337239Subaru Telescope, Maunakea
+T14 204.531090.941717+0.337240Canada-France-Hawaii Telescope, Maunakea
+675 243.137460.836357+0.546831Palomar Mountain

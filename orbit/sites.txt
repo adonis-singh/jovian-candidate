@@ -1,0 +1,45 @@
+269 289.309140.875510-0.482349Magellan-Baade Telescope
+291 248.400050.849476+0.526475LPL/Spacewatch II
+304 289.308580.875513-0.482346Las Campanas Observatory
+415 149.0636 0.81615 -0.57606 Kambah
+568 204.5278 0.94171 +0.33725 Maunakea
+621   7.485030.629461+0.774501Bergisch Gladbach
+644 243.140220.836325+0.546877Palomar Mountain/NEAT
+645 254.179420.841945+0.538563Apache Point-Sloan Digital Sky Survey
+675 243.137460.836357+0.546831Palomar Mountain
+691 248.399620.849471+0.526482Steward Observatory, Kitt Peak-Spacewatch
+695 248.405330.849504+0.526425Kitt Peak
+699 248.463310.819380+0.571930Lowell Observatory-LONEOS
+703 249.267360.845311+0.533211University of Arizona Catalina Sky Survey
+807 289.1941 0.86560 -0.49980 Cerro Tololo Observatory, La Serena
+809 289.266260.873440-0.486052European Southern Observatory, La Silla
+C32  41.4258 0.72496 +0.68694 Ka-Dar Observatory, TAU Station, Nizhny Arkhyz
+D29 118.4639 0.84204 +0.53767 Purple Mountain Observatory, XuYi Station
+F51 203.744090.936241+0.351543Pan-STARRS 1, Haleakala
+F52 203.744090.936239+0.351545Pan-STARRS 2, Haleakala
+G36 357.452500.797538+0.601812Calar Alto-CASADO
+G37 248.577790.822900+0.566927Lowell Discovery Telescope
+G96 249.211280.845107+0.533611University of Arizona Mt. Lemmon Survey
+H21 272.031730.772885+0.632471Astronomical Research Observatory, Westfield
+I52 249.211080.845109+0.533609Steward Observatory, Mt. Lemmon Station
+J04 343.488180.881471+0.471466ESA Optical Ground Station, Tenerife
+J43 352.133540.856441+0.515339Oukaimeden Observatory, Marrakech
+J75 357.434710.789388+0.612222OAM Observatory, La Sagra
+K88  19.893670.671543+0.738689GINOP-KHK, Piszkesteto
+M22  20.810330.845561-0.532616ATLAS South Africa, Sutherland
+P07 114.089870.928304-0.370597Space Surveillance Telescope, HEH Station
+R17 343.489690.881484+0.471430ATLAS-TDO
+T05 203.742990.936236+0.351547ATLAS-HKO, Haleakala
+T08 204.423950.943290+0.332467ATLAS-MLO, Mauna Loa
+T09 204.523960.941711+0.337239Subaru Telescope, Maunakea
+T12 204.530540.941733+0.337201University of Hawaii 88-inch telescope, Maunakea
+T14 204.531090.941717+0.337240Canada-France-Hawaii Telescope, Maunakea
+T15 204.530930.941728+0.337214Gemini North Observatory, Maunakea
+V00 248.399810.849456+0.526492Kitt Peak-Bok
+W05 271.267190.836205+0.546596Tree Gate Farm Observatory, Starkville
+W84 289.193580.865572-0.499793Cerro Tololo-DECam
+W92 290.673570.850987-0.524150MASTER-OAFA Observatory, San Juan
+X31 299.479340.850485-0.524263Galileo Galilei Observatory, Oro Verde
+Y00 315.215040.935906-0.351562SONEAR Observatory, Oliveira
+Y66 343.490530.881484+0.471429Two-meter Twin Telescope, TTT2
+Z80 359.628080.623054+0.779568Northolt Branch Observatory

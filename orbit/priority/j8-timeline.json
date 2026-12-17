@@ -1,0 +1,81 @@
+{
+  "object": "S/2021 J 8",
+  "circular": "https://minorplanetcenter.net/mpec/K26/K26G73.html",
+  "issued_utc": "2026-04-09T20:55Z",
+  "checked_utc": "2026-12-17",
+  "source": "MPC get-obs XML trkSub joined by obsID to WAMO submission_block_id for the nine published OBS_DF records",
+  "observations": [
+    {
+      "utc": "2021 09 05.46718",
+      "site": "568",
+      "obsid": "LSD2hn010000EKMx01000001c",
+      "submitted_tag": "j4c1561",
+      "block": "2021-09-14T02:53:23.001_0000EKMx_01",
+      "shared_block_with_A": true
+    },
+    {
+      "utc": "2021 09 05.47758",
+      "site": "568",
+      "obsid": "LSD2hn010000EKMx01000001d",
+      "submitted_tag": "j4c1561",
+      "block": "2021-09-14T02:53:23.001_0000EKMx_01",
+      "shared_block_with_A": true
+    },
+    {
+      "utc": "2021 09 06.44416",
+      "site": "568",
+      "obsid": "LSD2hn010000EKMx01000001a",
+      "submitted_tag": "j4c1561",
+      "block": "2021-09-14T02:53:23.001_0000EKMx_01",
+      "shared_block_with_A": true
+    },
+    {
+      "utc": "2021 09 06.45422",
+      "site": "568",
+      "obsid": "LSD2hn010000EKMx01000001b",
+      "submitted_tag": "j4c1561",
+      "block": "2021-09-14T02:53:23.001_0000EKMx_01",
+      "shared_block_with_A": true
+    },
+    {
+      "utc": "2021 10 02.04659",
+      "site": "304",
+      "obsid": "LSo0WA000000ENcW01000000g",
+      "submitted_tag": "j4c1561",
+      "block": "2021-10-20T00:33:14.000_0000ENcW_01",
+      "shared_block_with_A": false
+    },
+    {
+      "utc": "2021 10 02.07697",
+      "site": "304",
+      "obsid": "LSo0WA000000ENcW01000000h",
+      "submitted_tag": "j4c1561",
+      "block": "2021-10-20T00:33:14.000_0000ENcW_01",
+      "shared_block_with_A": false
+    },
+    {
+      "utc": "2021 10 06.02464",
+      "site": "304",
+      "obsid": "LSo0WA000000ENcW01000000i",
+      "submitted_tag": "j4c1561",
+      "block": "2021-10-20T00:33:14.000_0000ENcW_01",
+      "shared_block_with_A": false
+    },
+    {
+      "utc": "2021 10 11.02851",
+      "site": "304",
+      "obsid": "LSo0WA000000ENcW01000000j",
+      "submitted_tag": "j4c1561",
+      "block": "2021-10-20T00:33:14.000_0000ENcW_01",
+      "shared_block_with_A": false
+    },
+    {
+      "utc": "2021 10 11.06996",
+      "site": "304",
+      "obsid": "LSo0WA000000ENcW01000000k",
+      "submitted_tag": "j4c1561",
+      "block": "2021-10-20T00:33:14.000_0000ENcW_01",
+      "shared_block_with_A": false
+    }
+  ]
+}

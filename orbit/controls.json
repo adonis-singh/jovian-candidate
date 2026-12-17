@@ -1,0 +1,145 @@
+{
+  "tracks": 657,
+  "seeds": [
+    "j1c126a/j2160c3",
+    "j1c143a/j1152c8",
+    "j1c142b/j3131c5",
+    "j2c046c/j1152c8",
+    "j2c042a/j1152c2",
+    "j2c107a/j1167c8",
+    "j3c017a/j1160c2",
+    "j3c139b/j1161c4",
+    "j3c023a/j1150c8",
+    "j4c016b/j2139c3",
+    "j4c013a/j2139c2",
+    "j4c005b/j1152c3",
+    "j4c054b/j1161c4",
+    "j4c104a/j1132c6"
+  ],
+  "within_120_arcsec": [
+    [
+      "j1c143a/j1152c8",
+      "K705622",
+      59821.1868,
+      7.741
+    ],
+    [
+      "j1c143a/j1152c8",
+      "K705622",
+      59824.1884,
+      7.874
+    ],
+    [
+      "j1c142b/j3131c5",
+      "S229424",
+      55447.4009,
+      42.544
+    ],
+    [
+      "j1c142b/j3131c5",
+      "S229424",
+      55447.4686,
+      42.522
+    ],
+    [
+      "j1c142b/j3131c5",
+      "JMRDS12",
+      55471.3803,
+      46.401
+    ],
+    [
+      "j2c046c/j1152c8",
+      "K705622",
+      59821.1868,
+      67.653
+    ],
+    [
+      "j2c046c/j1152c8",
+      "K705622",
+      59824.1884,
+      67.327
+    ],
+    [
+      "j2c107a/j1167c8",
+      "je0342a",
+      58249.1709,
+      105.566
+    ],
+    [
+      "j2c107a/j1167c8",
+      "je0342a",
+      58254.2989,
+      111.044
+    ],
+    [
+      "j2c107a/j1167c8",
+      "je0342a",
+      58257.2447,
+      113.915
+    ],
+    [
+      "j3c023a/j1150c8",
+      "S85294b",
+      52675.4815,
+      39.865
+    ],
+    [
+      "j3c023a/j1150c8",
+      "S85294b",
+      52676.3965,
+      39.342
+    ],
+    [
+      "j3c023a/j1150c8",
+      "j4c1111",
+      59462.4724,
+      2.405
+    ],
+    [
+      "j3c023a/j1150c8",
+      "j4c1111",
+      59463.4492,
+      2.169
+    ],
+    [
+      "j4c016b/j2139c3",
+      "EJc0016",
+      52694.4614,
+      20.731
+    ]
+  ],
+  "controls": [
+    {
+      "radius_arcsec": 3,
+      "real_pairs": 2,
+      "rotations": 359,
+      "angles_with_at_least_as_many": 0,
+      "median_rotated": 0.0,
+      "max_rotated": 0
+    },
+    {
+      "radius_arcsec": 10,
+      "real_pairs": 4,
+      "rotations": 359,
+      "angles_with_at_least_as_many": 0,
+      "median_rotated": 0.0,
+      "max_rotated": 1
+    },
+    {
+      "radius_arcsec": 30,
+      "real_pairs": 5,
+      "rotations": 359,
+      "angles_with_at_least_as_many": 0,
+      "median_rotated": 0.0,
+      "max_rotated": 4
+    },
+    {
+      "radius_arcsec": 120,
+      "real_pairs": 15,
+      "rotations": 359,
+      "angles_with_at_least_as_many": 0,
+      "median_rotated": 1.0,
+      "max_rotated": 13
+    }
+  ]
+}
