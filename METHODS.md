@@ -56,7 +56,25 @@ We also checked [23,270 published directions](orbit/priority/live.json) for the 
 
 On 17 December 2026, [WAMO](orbit/priority/wamo.json) returned status I for each exact record. We also got status I for the [control tracklet](orbit/control.mpc), which fits S/2017 J 11 within 0.80″. A researcher could already know the orbit of an object that still appears in the isolated file.
 
-We checked [117 circulars](orbit/priority/circulars.csv) by machine. The MPC server refused a request for 2000-Y16. Sam Deen also described a search of 2002–03 Subaru images in the [Minor Planet Mailing List](https://groups.io/g/mpml/messages?expanded=1) under “Manual Jupiter moon search completed + results”. His post mentions 16 orbits. We have no comparison with those unpublished solutions. Any overlap could affect discovery credit.
+We checked [117 circulars](orbit/priority/circulars.csv) by machine. The MPC server refused a request for 2000-Y16. Our initial search missed a public match in the [Jovian Moon Hunt repository](https://github.com/thunkii/jovian-moon-hunt).
+
+## JMRD258
+
+Sam Deen and collaborators had already identified JMRD258 in the 2003 data. They [report submitting their astrometry on 15 December 2026](https://github.com/thunkii/jovian-moon-hunt/blob/eb61e440e661c0071d424055a27bac0bc2005eb7/README.md). Maia K [posted the repository link](https://groups.io/g/mpml/message/42484) on 16 December at 20:46 UTC. We committed the 16-position IAS15 fit locally at 22:55 UTC that evening.
+
+David J. Alba identified the match. I compared the [ten rows available on 16 December](https://github.com/thunkii/jovian-moon-hunt/blob/eb61e440e661c0071d424055a27bac0bc2005eb7/data/astrometry/jmrd_all_combined.txt#L381-L390) with the [eleven available on 17 December](https://github.com/thunkii/jovian-moon-hunt/blob/7b146771687be70d3e6ec963a1f33cdf186f87d0/data/astrometry/jmrd_all_combined.txt#L372-L382). The later file adds a Subaru measurement from 7 March 2003.
+
+Run this from the repository root to reproduce the comparison.
+
+```sh
+uv run --locked python orbit/jmrd258.py
+```
+
+The [script](orbit/jmrd258.py) verifies the hashes of both upstream files and the original v1.0.0 fit. It propagates the unchanged six-component state to each listed time using the T09 and T14 observatory coordinates and light travel time. The [residual table](tables/jmrd258.csv) gives the source line numbers and calculated minus observed offsets in arcseconds. The east component includes the cosine of declination.
+
+The first three timestamps match rows 1–3 of [A.mpc](orbit/A.mpc) within one second. The original Maunakea records use code 568 and the newer reductions use T09. I treat them as the same exposures. The other eight positions were outside the original orbit fit. We had previously inspected three of those exposures from 24 February as an image check. The comparison therefore does not constitute eleven new independent detections.
+
+For the [separate refit](orbit/jmrd258.json), I used one 2003 reduction throughout. I omitted all four original 2003 measurements, including a fourth observation with a different timestamp. I fit the eleven JMRD258 positions followed by the twelve MPC positions from 2021 onward, starting from the original orbit with equal coordinate weights. The residuals follow that order. The original solution, archival tests and review results remain unchanged.
 
 ## Reproduction
 

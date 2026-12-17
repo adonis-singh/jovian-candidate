@@ -1,8 +1,22 @@
-# A possible moon of Jupiter
+# A proposed 23-year orbit for JMRD258
 
-In 2003, 2021, 2024 and 2026, astronomers reported sightings near Jupiter under four different IDs. I used Codex to search the Minor Planet Center’s Isolated Tracklet File and found that all 16 positions fit a single retrograde orbit. The root mean square error on the sky is **0.34 arcseconds**.
+**Correction, 17 December 2026.** David J. Alba ([@noemascope](https://x.com/noemascope)) pointed out that Candidate A matches **JMRD258**, a Jovian satellite candidate already reported by Sam Deen and collaborators. I missed their public data in my original search and retract the statement that I found no published match. Credit for the earlier identification belongs to Deen’s team.
 
-**The identification is unconfirmed.** I found no published match as of 17 December 2026. The original observers or other researchers may already have linked these sightings. If you recognize the object, please [open an issue](https://github.com/adonis-singh/jovian-candidate/issues) with a designation, an observation ID or an orbit we can compare.
+Deen [described his search](https://groups.io/g/mpml/message/42481) of archival Subaru images. Maia K [shared the team’s data](https://groups.io/g/mpml/message/42484) on 16 December, before our first orbit fit. The [first public table](https://github.com/thunkii/jovian-moon-hunt/blob/eb61e440e661c0071d424055a27bac0bc2005eb7/README.md) includes ten positions for JMRD258 over 19 days in 2003. The [updated table](https://github.com/thunkii/jovian-moon-hunt/blob/7b146771687be70d3e6ec963a1f33cdf186f87d0/README.md) includes eleven over 29.9 days.
+
+This project proposes that JMRD258 also appears in observations from 2021, 2024 and 2026. I used Codex to search the Minor Planet Center’s Isolated Tracklet File. We linked 16 positions under four IDs before learning about JMRD258. The candidate still needs formal confirmation.
+
+## Comparison with JMRD258
+
+I used the [original orbit](https://github.com/adonis-singh/jovian-candidate/blob/v1.0.0/orbit/fits.json) unchanged to predict the positions at all [eleven observation times](https://github.com/thunkii/jovian-moon-hunt/blob/7b146771687be70d3e6ec963a1f33cdf186f87d0/data/astrometry/jmrd_all_combined.txt#L372-L382). The largest discrepancy was **0.588″** and the radial RMS was **0.425″**.
+
+Three measurements appear to come from the same Subaru exposures as three of the original 16. The other eight agree with the original orbit to a radial RMS of 0.414″. In a separate fit, I replaced our four 2003 positions with the eleven JMRD258 measurements and kept the twelve later positions. The 23 positions fit one retrograde orbit with a radial RMS of **0.211″**.
+
+[Check each position](tables/jmrd258.csv) · [Inspect the separate fit](orbit/jmrd258.json) · [Repeat the comparison](METHODS.md#jmrd258) · [Report an earlier linkage or alternative orbit](https://github.com/adonis-singh/jovian-candidate/issues)
+
+## Original analysis
+
+The original 16-position fit had a radial RMS of 0.336″. We made the figures, ran the blinded review and released the video before comparing our orbit with JMRD258.
 
 [Download the observations](orbit/A.mpc) · [Run a blind check](orbit/recovery/review.zip) · [Watch the 36-second video](https://github.com/adonis-singh/jovian-candidate/releases/download/v1.0.0/launch.mp4)
 
